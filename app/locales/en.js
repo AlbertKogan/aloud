@@ -4,7 +4,18 @@ export default {
   "app.title": "Aloud — French pronunciation",
   "app.sections": "Sections",
   "app.language": "Language",
+  "app.skip": "Skip to content",
+  "app.loading": "Loading…",
   "app.loadError": "The content could not be loaded. Run make content-dry and reload the page.",
+
+  "practice.compareShort": "Compare",
+  "phrases.intro": "Read each one aloud before you listen. Then compare.",
+  "steps.listen": "Listen",
+  "steps.listenText": "Play the sound and the example words.",
+  "steps.record": "Read aloud",
+  "steps.recordText": "Hold the microphone and say the phrase.",
+  "steps.compare": "Compare",
+  "steps.compareText": "Play yourself against the reference.",
 
   "tab.cards": "Cards",
   "tab.phrases": "Phrases",
@@ -44,7 +55,7 @@ export default {
 
   "phrases.back": "Back to phrases",
   "phrases.notFound": "Phrase not found.",
-  "phrases.summary": ({ done, shown, filtered }) => `Read cold, listen, compare. ${done} of ${shown} ${filtered ? "shown are " : ""}done.`,
+  "phrases.summary": ({ done, shown, filtered }) => `${done} of ${shown} ${filtered ? "shown are " : ""}done.`,
   "phrases.none": "No phrases match these filters.",
   "phrases.clear": "Clear filters",
   "phrases.showAnnotation": "Show annotation",

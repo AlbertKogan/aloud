@@ -6,7 +6,18 @@ export default {
   "app.title": "Aloud — французское произношение",
   "app.sections": "Разделы",
   "app.language": "Язык",
+  "app.skip": "Перейти к содержимому",
+  "app.loading": "Загрузка…",
   "app.loadError": "Не удалось загрузить материалы. Выполните make content-dry и обновите страницу.",
+
+  "practice.compareShort": "Сравнить",
+  "phrases.intro": "Прочитайте фразу вслух до прослушивания. Потом сравните.",
+  "steps.listen": "Послушайте",
+  "steps.listenText": "Включите звук и слова-примеры.",
+  "steps.record": "Прочитайте вслух",
+  "steps.recordText": "Удерживайте микрофон и произнесите фразу.",
+  "steps.compare": "Сравните",
+  "steps.compareText": "Послушайте себя рядом с эталоном.",
 
   "tab.cards": "Карточки",
   "tab.phrases": "Фразы",
@@ -46,7 +57,7 @@ export default {
 
   "phrases.back": "К фразам",
   "phrases.notFound": "Фраза не найдена.",
-  "phrases.summary": ({ done, shown, filtered }) => `Прочитайте с ходу, послушайте, сравните. Пройдено ${done} из ${filtered ? "показанных " : ""}${shown}.`,
+  "phrases.summary": ({ done, shown, filtered }) => `Пройдено ${done} из ${filtered ? "показанных " : ""}${shown}.`,
   "phrases.none": "Под эти фильтры не подходит ни одна фраза.",
   "phrases.clear": "Сбросить фильтры",
   "phrases.showAnnotation": "Показать разбор",

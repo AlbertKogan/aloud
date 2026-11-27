@@ -12,6 +12,14 @@ const WINDOW = 0.3; // half width of the loop when there are no word segments
 const STEP = 0.15; // and the grid it snaps to, so sliding does not restart it constantly
 const ROW = 30; // height of one row of word labels
 
+// Rounded ends where the browser can draw them.
+function fillBar(g, x, y, height, radii) {
+  if (!g.roundRect) return g.fillRect(x, y, BAR, height);
+  g.beginPath();
+  g.roundRect(x, y, BAR, height, radii);
+  g.fill();
+}
+
 /**
  * @param {object} o
  * @param {string} o.name accessible name
@@ -57,9 +65,9 @@ export function createWave({ name, onPlay, onLoop, onRelease, onWord }) {
       const up = Math.max(2, level * (base - 2));
       g.fillStyle = fill;
       g.globalAlpha = alpha;
-      g.fillRect(x, base - up, BAR, up);
+      fillBar(g, x, base - up, up, [BAR / 2, BAR / 2, 0, 0]);
       g.globalAlpha = alpha * 0.35;
-      g.fillRect(x, base + 1, BAR, Math.max(1, up * ((hgt - base - 1) / base)));
+      fillBar(g, x, base + 1, Math.max(1, up * ((hgt - base - 1) / base)), [0, 0, BAR / 2, BAR / 2]);
     };
 
     if (live) {
@@ -71,23 +79,27 @@ export function createWave({ name, onPlay, onLoop, onRelease, onWord }) {
       if (bars.length !== count) bars = sound.peaks(buffer, count);
       const x = (t) => (t / duration()) * w;
       if (selection) {
-        g.fillStyle = color("--acc");
+        g.fillStyle = color("--tone");
         g.globalAlpha = 0.18;
         g.fillRect(x(selection.from), 0, x(selection.to) - x(selection.from), hgt);
         g.globalAlpha = 1;
         g.fillRect(x(selection.from), 0, 2, hgt);
         g.fillRect(x(selection.to) - 2, 0, 2, hgt);
       }
+      const tone = g.createLinearGradient(0, 0, w, 0);
+      tone.addColorStop(0, color("--tone"));
+      tone.addColorStop(1, color("--tone2") || color("--tone"));
       for (let i = 0; i < count; i++) {
         const t = ((i + 0.5) / count) * duration();
         const seg = segments.find((s) => t >= s.start && t <= (s.openEnd ? duration() : s.end));
         const scored = seg?.status ? color("--" + seg.status) : null;
         const played = position != null && t <= position;
         const inside = selection && t >= selection.from && t <= selection.to;
-        const fill = scored || color(played || inside ? "--tone" : "--bar");
-        let alpha = 1;
-        if (selection) alpha = inside ? (played ? 1 : 0.65) : 0.3;
-        else if (position != null && !played && scored) alpha = 0.4;
+        const fill = scored || tone;
+        // bright once played; scored bars keep their colour at rest
+        let alpha = scored ? 1 : 0.5;
+        if (selection) alpha = inside ? (played ? 1 : 0.65) : 0.25;
+        else if (position != null) alpha = played ? 1 : scored ? 0.4 : 0.3;
         bar(i * (BAR + GAP), bars[i] * grow, fill, alpha);
       }
       if (position != null) {

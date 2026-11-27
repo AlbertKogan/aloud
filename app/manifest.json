@@ -3,8 +3,8 @@
   "short_name": "Aloud",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#111111",
-  "theme_color": "#ff5500",
+  "background_color": "#05060b",
+  "theme_color": "#05060b",
   "icons": [
     { "src": "icon.svg", "type": "image/svg+xml", "sizes": "any" },
     { "src": "icon.png", "type": "image/png", "sizes": "512x512" }

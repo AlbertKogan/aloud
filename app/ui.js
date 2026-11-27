@@ -36,6 +36,8 @@ export function icon(name) {
 
 export const calm = () => matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+export const scrollBehavior = () => (calm() ? "auto" : "smooth");
+
 // Motion is optional decoration: with reduced motion, or without the library, jump to the end.
 export function animate(target, keyframes, options) {
   if (calm() || !window.Motion) return null;

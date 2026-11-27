@@ -47,7 +47,7 @@ function mySegments(report, ref) {
     .filter((s) => s.start != null && s.end != null);
 }
 
-export function createPractice(text, clip) {
+export function createPractice(text, clip, heading = "h3") {
   let alive = true;
   let ref = null; // timings of the reference clip
   let refReady = false;
@@ -69,7 +69,7 @@ export function createPractice(text, clip) {
     });
     playButton.onclick = () => sound.play(url(), undefined, wave.onProgress).catch(failed);
     const empty = h("p", { class: "lane-empty" });
-    const el = h("section", { class: "lane " + kind }, h("div", { class: "lane-head" }, playButton, h("h3", {}, title), extra), h("div", { class: "lane-body" }, wave.el, empty));
+    const el = h("section", { class: "lane " + kind }, h("div", { class: "lane-head" }, playButton, h(heading, {}, title), extra), h("div", { class: "lane-body" }, wave.el, empty));
     return { el, wave, playButton, extra, empty };
   }
 
@@ -78,7 +78,7 @@ export function createPractice(text, clip) {
   reference.playButton.disabled = !clip;
   reference.empty.textContent = clip ? "" : t("practice.noReference");
 
-  const ab = h("button", { type: "button", class: "round ab", "aria-label": t("practice.compare") }, h("span", {}, "A"), icon("play"), h("span", {}, "B"));
+  const ab = h("button", { type: "button", class: "round ab", "aria-label": `${t("practice.compareShort")}: ${t("practice.compare")}`, title: t("practice.compare") }, icon("play"), h("span", {}, t("practice.compareShort")));
 
   async function compare() {
     const entry = mine.get(text);
@@ -113,7 +113,7 @@ export function createPractice(text, clip) {
     const theirs = theirSpan(segment);
     const playMine = () => sound.play(entry.url, mySpan, you.wave.onProgress);
     const playRef = () => sound.play(clip, theirs, reference.wave.onProgress);
-    const button = (label, enabled, run) => h("button", { type: "button", class: "pill", disabled: !enabled, onclick: () => run().catch(failed) }, icon("play"), label);
+    const button = (label, enabled, run, kind = "") => h("button", { type: "button", class: "pill " + kind, disabled: !enabled, onclick: () => run().catch(failed) }, icon("play"), label);
     const detail = h("p", { class: "detail", "aria-live": "polite" }, t("sound.tap"));
     const sounds = segment.words.map((w) =>
       h("div", { class: "sheet-word" }, h("div", { class: "sheet-word-head" }, h("b", { lang: "fr" }, w.text), h("span", {}, w.score == null ? "–" : String(w.score))),
@@ -123,7 +123,7 @@ export function createPractice(text, clip) {
     );
     const sheet = openSheet(segment.label,
       h("div", { class: "pills" },
-        button(t("sheet.reference"), theirs, playRef),
+        button(t("sheet.reference"), theirs, playRef, "ref"),
         button(t("sheet.mine"), true, playMine),
         button(t("sheet.both"), theirs, async () => (await playRef()) && playMine())),
       sounds, detail);
@@ -134,7 +134,7 @@ export function createPractice(text, clip) {
 
   function scoreSheet(entry, engine) {
     const { report } = entry.results[engine];
-    const row = (label, v) => v != null && h("div", { class: "metric" }, h("span", {}, label), h("meter", { min: "0", max: "100", value: String(v) }), h("b", {}, String(v)));
+    const row = (label, v) => v != null && h("div", { class: "metric" }, h("span", {}, label), h("meter", { min: "0", max: "100", value: String(v), "aria-label": label }), h("b", {}, String(v)));
     openSheet(t("score.title", { name: engineName(engine) }),
       row(t("score.score"), report.judged.score), row(t("score.completeness"), report.completeness), row(t("score.intonation"), report.intonation), row(t("score.rhythm"), report.rhythm),
       h("p", {}, counted(report.judged)),
@@ -185,7 +185,8 @@ export function createPractice(text, clip) {
           entry.shown = engine;
           drawScore(entry);
         },
-      }, figure, h("span", {}, `${labelled ? name : t("score.caption")} · ${t("score.seconds", { seconds: number(seconds, 1) })}`));
+      }, figure, h("span", {}, labelled ? name : t("score.caption"), h("span", { class: "seconds" }, ` · ${t("score.seconds", { seconds: number(seconds, 1) })}`)),
+        engine === shown && icon("next")); // the shown score opens its details
       if (!entry.animated.has(engine)) {
         entry.animated.add(engine);
         animate(chip, { scale: [0.6, 1] }, { type: "spring", bounce: 0.5, duration: 0.5 });
@@ -306,7 +307,9 @@ export function createPractice(text, clip) {
   });
 
   // ---- first paint ----
-  const el = h("div", { class: "practice" }, reference.el, you.el, note, h("p", { class: "tip" }, t("practice.tip")));
+  const key = (label, ...keys) => h("span", {}, keys.map((k) => h("kbd", {}, k)), label);
+  const keys = h("p", { class: "keys" }, key(t("practice.reference"), "1"), key(t("practice.you"), "2"), key(t("practice.compareShort"), "3"), key(t("common.pager"), "←", "→"));
+  const el = h("div", { class: "practice" }, reference.el, you.el, note, h("p", { class: "tip" }, t("practice.tip")), keys);
   sync();
   let phase = null;
   const unfollow = scoring.onModel((model) => {
