@@ -138,7 +138,8 @@ function viewCards() {
     !done && h("ol", { class: "steps" }, ["listen", "record", "compare"].map((step) => h("li", {}, h("b", {}, t(`steps.${step}`)), h("small", {}, t(`steps.${step}Text`))))),
     next && h("a", { class: "continue", href: "#/card/" + next.id }, tile(next),
       h("span", { class: "t" }, h("small", {}, t(done ? "cards.continue" : "cards.start")), next.title),
-      h("span", { class: "go" }, icon("next"))));
+      h("span", { class: "go" }, icon("next"))),
+    offlineStatus());
   return [hero, [...sections].map(([name, group]) =>
     h("section", { class: "block" },
       h("div", { class: "section-head" }, h("h2", {}, name),
@@ -150,8 +151,7 @@ function viewCards() {
           h("span", { class: "t" }, c.title, h("small", {}, t("kind." + c.kind))),
           done ? h("span", { class: "tick", role: "img", "aria-label": t("common.done") }, icon("check"))
             : c.ipa && c.ipa.length <= 5 ? h("span", { class: "num" }, String(c.order)) : null));
-      })))),
-    offlineStatus()];
+      }))))];
 }
 
 function line(item) {
