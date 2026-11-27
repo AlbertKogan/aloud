@@ -97,11 +97,11 @@ Port `pronscore` behaviour exactly first. Improve afterwards, one change at a ti
 | Python | Rust | Note |
 | --- | --- | --- |
 | `audio.py` | `audio.rs` | Reimplement librosa's frame-based trim. Existing `resample.rs` will differ slightly from librosa's resampler. |
-| `decode.py` | `ctc.rs` (exists) | Add end frames. |
-| `diff.py` | `diff.rs` | Unit costs, optional deletions free. Keep the POC's feature-weighted `align.rs` for later. |
+| `decode.py` | `viterbi.rs`, `report.rs` | Add end frames. |
+| `diff.py` | `diff.rs` | Unit costs, optional deletions free. A feature-weighted version can come later. |
 | `align/ctc_viterbi.py` | `viterbi.rs` | Same tie-breaking. |
 | `gop.py`, `verdict.py`, `report.py` | same names | Use `f64`. Python rounds halves to even; match it. |
-| `g2p.py` symbol cleanup | `normalize.rs` | Use `pronscore`'s `symbol_map.json`, not the POC's `phoneme-map-fr.json`. |
+| `g2p.py` symbol cleanup | `diff.rs`, `report.rs` | Use `pronscore`'s `symbol_map.json`. |
 | `prosody.py` | `pitch.rs` | YIN replaces Praat. Results will be close, not identical. |
 | `reference_check.py` | build step | Runs once per reference clip; the warning is stored. |
 
