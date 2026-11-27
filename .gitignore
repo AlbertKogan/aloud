@@ -6,7 +6,9 @@
 .DS_Store
 .idea/
 .vscode/
-.claude/settings.local.json
+.claude/
+.agents/
+skills-lock.json
 
 # Rust, Node, Python
 /target/
