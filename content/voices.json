@@ -1,0 +1,14 @@
+{
+  "model": "eleven_v4",
+  "default": "Antoine",
+  "voices": {
+    "Antoine": "1a3lMdKLUcfcMtvN772u",
+    "Maxime": "5Qfm4RqcAer0xoyWtoHC",
+    "Victoire": "O31r762Gb3WFygrEOGh0",
+    "Manon": "m5U7XCsc8v988k2RJAqN",
+    "Victor": "GPAQQPp9dazaB2bl4zg9",
+    "Jeanne": "txtf1EDouKke753vN8SL",
+    "Hugo": "IbbR6Av0dWuQJS0b8JVT",
+    "Lucie": "YxrwjAKoUKULGd0g8K9Y"
+  }
+}

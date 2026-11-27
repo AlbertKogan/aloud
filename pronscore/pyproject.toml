@@ -1,0 +1,36 @@
+[project]
+name = "pronscore"
+version = "0.1.0"
+description = "Local, offline scoring of French pronunciation, per phoneme and per word"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = [
+    "huggingface-hub==2.4.0",
+    "librosa==1.0.1",
+    "numpy==2.5.5",
+    "phonemizer==3.6.0",
+    "praat-parselmouth==0.4.7",
+    "pydantic==2.14.4",
+    "soundfile==0.14.0",
+    "torch==2.15.0",
+    "transformers==5.24.1",
+    "typer==0.29.2",
+]
+
+[project.scripts]
+pronscore = "pronscore.cli:app"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["integration: needs the model, espeak-ng and the macOS say voice"]
+
+[build-system]
+requires = ["uv_build>=0.12.9,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+    "torchaudio==2.11.1",
+]

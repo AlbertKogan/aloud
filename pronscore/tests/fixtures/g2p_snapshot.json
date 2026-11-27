@@ -1,0 +1,22 @@
+{
+  "p01": [["Je", "ʒ (ə)"], ["voudrais", "v u d ʁ ɛ z"], ["un", "œ̃"], ["café", "k a f e"]],
+  "p02": [["Les", "l e z"], ["amis", "a m i"], ["arrivent", "a ʁ i v"], ["ce", "s (ə)"], ["soir", "s w a ʁ"]],
+  "p03": [["Un", "œ̃ n"], ["élève", "e l ɛ v"], ["pose", "p ɔ z"], ["une", "y n"], ["question", "k ɛ s t j ɔ̃"]],
+  "p04": [["L'eau", "l o"], ["est", "ɛ"], ["très", "t ʁ ɛ"], ["froide", "f ʁ w a d"]],
+  "p05": [["J'ai", "ʒ e"], ["faim", "f ɛ̃"], ["depuis", "d (ə) p y i"], ["ce", "s (ə)"], ["matin", "m a t ɛ̃"]],
+  "p06": [["Il", "i l"], ["fait", "f ɛ"], ["beau", "b o"], ["aujourd'hui", "o ʒ u ʁ d y i"]],
+  "p07": [["Où", "u"], ["est", "ɛ"], ["la", "l a"], ["gare", "ɡ a ʁ"], ["s'il", "s i l"], ["vous", "v u"], ["plaît", "p l ɛ"]],
+  "p08": [["Nous", "n u z"], ["allons", "a l ɔ̃ z"], ["au", "o"], ["cinéma", "s i n e m a"], ["demain", "d (ə) m ɛ̃"]],
+  "p09": [["Elle", "ɛ l"], ["habite", "a b i t"], ["dans", "d ɑ̃ z"], ["une", "y n"], ["petite", "p (ə) t i t"], ["maison", "m ɛ z ɔ̃"]],
+  "p10": [["Combien", "k ɔ̃ b j ɛ̃"], ["coûte", "k u t"], ["ce", "s (ə)"], ["billet", "b i j ɛ"], ["de", "d (ə)"], ["train", "t ʁ ɛ̃"]],
+  "p11": [["Mon", "m ɔ̃"], ["frère", "f ʁ ɛ ʁ"], ["travaille", "t ʁ a v a j"], ["à", "a"], ["l'hôpital", "l o p i t a l"]],
+  "p12": [["Tu", "t y"], ["peux", "p ø"], ["répéter", "ʁ e p e t e"], ["plus", "p l y"], ["lentement", "l ɑ̃ t m ɑ̃"]],
+  "p13": [["La", "l a"], ["nuit", "n y i"], ["les", "l e"], ["rues", "ʁ y"], ["sont", "s ɔ̃"], ["calmes", "k a l m"]],
+  "p14": [["J'aime", "ʒ ɛ m"], ["le", "l (ə)"], ["pain", "p ɛ̃"], ["et", "e"], ["le", "l (ə)"], ["fromage", "f ʁ o m a ʒ"]],
+  "p15": [["Vous", "v u z"], ["avez", "a v e z"], ["une", "y n"], ["chambre", "ʃ ɑ̃ b ʁ"], ["pour", "p u ʁ"], ["deux", "d ø"]],
+  "p16": [["Le", "l (ə)"], ["petit", "p (ə) t i"], ["garçon", "ɡ a ʁ s ɔ̃"], ["mange", "m ɑ̃ ʒ"], ["une", "y n"], ["pomme", "p ɔ m"]],
+  "p17": [["On", "ɔ̃"], ["se", "s (ə)"], ["voit", "v w a"], ["lundi", "l œ̃ d i"], ["après", "a p ʁ ɛ"], ["le", "l (ə)"], ["travail", "t ʁ a v a j"]],
+  "p18": [["Il", "i l"], ["y", "i"], ["a", "a"], ["trois", "t ʁ w a"], ["chiens", "ʃ j ɛ̃"], ["dans", "d ɑ̃"], ["le", "l (ə)"], ["jardin", "ʒ a ʁ d ɛ̃"]],
+  "p19": [["Je", "ʒ (ə)"], ["ne", "n (ə)"], ["comprends", "k ɔ̃ p ʁ ɑ̃"], ["pas", "p a"], ["ce", "s (ə)"], ["mot", "m o"]],
+  "p20": [["Huit", "y i t"], ["heures", "œ ʁ"], ["c'est", "s ɛ t"], ["un", "œ̃"], ["peu", "p ø"], ["tôt", "t o"]]
+}

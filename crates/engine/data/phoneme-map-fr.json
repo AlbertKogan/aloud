@@ -1,0 +1,11 @@
+{
+  "_comment": "v0 normalisation for fr-FR. raw model token -> canonical. Tune from a histogram of raw model tokens.",
+  "map": {
+    "ɒ̃": "ɑ̃",
+    "œ̃": "ɛ̃",
+    "r": "ʁ", "ʀ": "ʁ", "ɹ": "ʁ", "ɾ": "ʁ",
+    "ɑ": "a", "ɐ": "a",
+    "g": "ɡ"
+  },
+  "drop": ["ː", "ˈ", "ˌ", "ʔ"]
+}

@@ -1,0 +1,35 @@
+{
+  "phrases": [
+    {"id": "p01", "text": "Je voudrais un café"},
+    {"id": "p02", "text": "Les amis arrivent ce soir"},
+    {"id": "p03", "text": "Un élève pose une question"},
+    {"id": "p04", "text": "L'eau est très froide"},
+    {"id": "p05", "text": "J'ai faim depuis ce matin"},
+    {"id": "p06", "text": "Il fait beau aujourd'hui"},
+    {"id": "p07", "text": "Où est la gare, s'il vous plaît ?"},
+    {"id": "p08", "text": "Nous allons au cinéma demain"},
+    {"id": "p09", "text": "Elle habite dans une petite maison"},
+    {"id": "p10", "text": "Combien coûte ce billet de train ?"},
+    {"id": "p11", "text": "Mon frère travaille à l'hôpital"},
+    {"id": "p12", "text": "Tu peux répéter plus lentement ?"},
+    {"id": "p13", "text": "La nuit, les rues sont calmes"},
+    {"id": "p14", "text": "J'aime le pain et le fromage"},
+    {"id": "p15", "text": "Vous avez une chambre pour deux ?"},
+    {"id": "p16", "text": "Le petit garçon mange une pomme"},
+    {"id": "p17", "text": "On se voit lundi après le travail"},
+    {"id": "p18", "text": "Il y a trois chiens dans le jardin"},
+    {"id": "p19", "text": "Je ne comprends pas ce mot"},
+    {"id": "p20", "text": "Huit heures, c'est un peu tôt"}
+  ],
+  "minimal_pairs": [
+    {"a": {"text": "roue", "ipa": "ʁ u"}, "b": {"text": "rue", "ipa": "ʁ y"}},
+    {"a": {"text": "dessous", "ipa": "d (ə) s u"}, "b": {"text": "dessus", "ipa": "d (ə) s y"}},
+    {"a": {"text": "vin", "ipa": "v ɛ̃"}, "b": {"text": "vent", "ipa": "v ɑ̃"}},
+    {"a": {"text": "bon", "ipa": "b ɔ̃"}, "b": {"text": "banc", "ipa": "b ɑ̃"}},
+    {"a": {"text": "peur", "ipa": "p œ ʁ"}, "b": {"text": "pour", "ipa": "p u ʁ"}},
+    {"a": {"text": "deux", "ipa": "d ø"}, "b": {"text": "dé", "ipa": "d e"}},
+    {"a": {"text": "cou", "ipa": "k u"}, "b": {"text": "cul", "ipa": "k y"}},
+    {"a": {"text": "rose", "ipa": "ʁ o z"}, "b": {"text": "rosse", "ipa": "ʁ ɔ s"}},
+    {"a": {"text": "jeune", "ipa": "ʒ œ n"}, "b": {"text": "jeûne", "ipa": "ʒ ø n"}}
+  ]
+}

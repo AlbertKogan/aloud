@@ -1,0 +1,3245 @@
+{
+  "language": "fr-FR",
+  "pack_version": "0.1-draft",
+  "generated": "2026-11-21",
+  "notes": "IPA is a target for hand-checking; the TTS Reference decides. ↗/↘ = pitch, ‖ = pause, ‿ = liaison, . = syllable break (shown for enchaînement), (ə) = optional schwa.",
+  "phrases": [
+    {
+      "id": "fr.phrase.daily-cafe",
+      "text": "Bonjour, je voudrais un café, s'il vous plaît.",
+      "source": {
+        "work": {
+          "en": "Everyday French",
+          "ru": "Повседневный французский"
+        },
+        "character_or_artist": {
+          "en": "everyday situations",
+          "ru": "повседневные ситуации"
+        },
+        "year": null,
+        "type": "everyday"
+      },
+      "difficulty": "easy",
+      "slang_optional": false,
+      "casual": false,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "bɔ̃ʒuʁ ʒə vudʁɛ ɛ̃ kafe sil vu plɛ",
+      "cards": [
+        "fr.sound.on",
+        "fr.rule.ai-ei",
+        "fr.rule.elision"
+      ],
+      "annotations": [
+        {
+          "span": "Bonjour",
+          "pronunciation": "bɔ̃ʒuʁ",
+          "why": {
+            "en": "on = [ɔ̃], ou = [u]",
+            "ru": "on = [ɔ̃], ou = [u]"
+          },
+          "card": "fr.sound.on"
+        },
+        {
+          "span": "voudrais",
+          "pronunciation": "vudʁɛ",
+          "why": {
+            "en": "ais = [ɛ], s silent",
+            "ru": "ais = [ɛ], s не читается"
+          },
+          "card": "fr.rule.ai-ei"
+        },
+        {
+          "span": "s'il vous plaît",
+          "pronunciation": "sil vu plɛ",
+          "why": {
+            "en": "si + il → s'il; final t and s silent",
+            "ru": "si + il → s'il; конечные t и s не читаются"
+          },
+          "card": "fr.rule.elision"
+        }
+      ],
+      "translation": {
+        "en": "Hello, I'd like a coffee, please.",
+        "ru": "Здравствуйте, мне, пожалуйста, кофе."
+      },
+      "meanings": [
+        {
+          "term": "je voudrais",
+          "meaning": {
+            "en": "I would like: a polite request",
+            "ru": "я бы хотел(а); вежливая просьба"
+          }
+        }
+      ],
+      "voice": "Victoire"
+    },
+    {
+      "id": "fr.phrase.daily-addition",
+      "text": "L'addition, s'il vous plaît.",
+      "source": {
+        "work": {
+          "en": "Everyday French",
+          "ru": "Повседневный французский"
+        },
+        "character_or_artist": {
+          "en": "everyday situations",
+          "ru": "повседневные ситуации"
+        },
+        "year": null,
+        "type": "everyday"
+      },
+      "difficulty": "easy",
+      "slang_optional": false,
+      "casual": false,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "ladisjɔ̃ sil vu plɛ",
+      "cards": [
+        "fr.rule.ti-tion",
+        "fr.rule.double-consonants"
+      ],
+      "annotations": [
+        {
+          "span": "L'addition",
+          "pronunciation": "ladisjɔ̃",
+          "why": {
+            "en": "-tion = [sjɔ̃]",
+            "ru": "-tion = [sjɔ̃]"
+          },
+          "card": "fr.rule.ti-tion"
+        },
+        {
+          "span": "L'addition",
+          "pronunciation": "ladisjɔ̃",
+          "why": {
+            "en": "dd = one [d]",
+            "ru": "dd = один [d]"
+          },
+          "card": "fr.rule.double-consonants"
+        }
+      ],
+      "translation": {
+        "en": "The bill, please.",
+        "ru": "Счёт, пожалуйста."
+      },
+      "meanings": [
+        {
+          "term": "l'addition",
+          "meaning": {
+            "en": "the bill in a café",
+            "ru": "счёт в кафе"
+          }
+        }
+      ],
+      "voice": "Maxime"
+    },
+    {
+      "id": "fr.phrase.daily-combien",
+      "text": "Ça coûte combien ?",
+      "source": {
+        "work": {
+          "en": "Everyday French",
+          "ru": "Повседневный французский"
+        },
+        "character_or_artist": {
+          "en": "everyday situations",
+          "ru": "повседневные ситуации"
+        },
+        "year": null,
+        "type": "everyday"
+      },
+      "difficulty": "easy",
+      "slang_optional": false,
+      "casual": false,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "sa kut kɔ̃bjɛ̃",
+      "cards": [
+        "fr.rule.c-g-soft-hard",
+        "fr.sound.in",
+        "fr.sentence.intonation-questions"
+      ],
+      "annotations": [
+        {
+          "span": "Ça",
+          "pronunciation": "sa",
+          "why": {
+            "en": "ç = [s]",
+            "ru": "ç = [s]"
+          },
+          "card": "fr.rule.c-g-soft-hard"
+        },
+        {
+          "span": "combien",
+          "pronunciation": "kɔ̃bjɛ̃",
+          "why": {
+            "en": "two nasals: om = [ɔ̃], ien = [jɛ̃]",
+            "ru": "два носовых: om = [ɔ̃], ien = [jɛ̃]"
+          },
+          "card": "fr.sound.in"
+        },
+        {
+          "span": "combien",
+          "pronunciation": "kɔ̃bjɛ̃",
+          "why": {
+            "en": "question by melody only: the voice rises",
+            "ru": "вопрос только интонацией: голос идёт вверх"
+          },
+          "card": "fr.sentence.intonation-questions"
+        }
+      ],
+      "translation": {
+        "en": "How much is it?",
+        "ru": "Сколько это стоит?"
+      },
+      "meanings": [
+        {
+          "term": "ça coûte combien",
+          "meaning": {
+            "en": "casual way to ask the price",
+            "ru": "разговорный вопрос о цене"
+          }
+        }
+      ],
+      "voice": "Manon"
+    },
+    {
+      "id": "fr.phrase.daily-metro",
+      "text": "Excusez-moi, où est le métro ?",
+      "source": {
+        "work": {
+          "en": "Everyday French",
+          "ru": "Повседневный французский"
+        },
+        "character_or_artist": {
+          "en": "everyday situations",
+          "ru": "повседневные ситуации"
+        },
+        "year": null,
+        "type": "everyday"
+      },
+      "difficulty": "easy",
+      "slang_optional": false,
+      "casual": false,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "ɛkskyze mwa u ɛ lə metʁo",
+      "cards": [
+        "fr.rule.x",
+        "fr.rule.oi-oin",
+        "fr.sound.u"
+      ],
+      "annotations": [
+        {
+          "span": "Excusez",
+          "pronunciation": "ɛkskyze",
+          "why": {
+            "en": "x = [ks]; ez = [e]",
+            "ru": "x = [ks]; ez = [e]"
+          },
+          "card": "fr.rule.x"
+        },
+        {
+          "span": "moi",
+          "pronunciation": "mwa",
+          "why": {
+            "en": "oi = [wa]",
+            "ru": "oi = [wa]"
+          },
+          "card": "fr.rule.oi-oin"
+        },
+        {
+          "span": "où",
+          "pronunciation": "u",
+          "why": {
+            "en": "où = [u]",
+            "ru": "où = [u]"
+          },
+          "card": "fr.sound.u"
+        }
+      ],
+      "translation": {
+        "en": "Excuse me, where's the metro?",
+        "ru": "Извините, где метро?"
+      },
+      "meanings": [
+        {
+          "term": "excusez-moi",
+          "meaning": {
+            "en": "excuse me (to get attention)",
+            "ru": "извините (обращение)"
+          }
+        }
+      ],
+      "voice": "Antoine"
+    },
+    {
+      "id": "fr.phrase.daily-carte",
+      "text": "Je peux payer par carte ?",
+      "source": {
+        "work": {
+          "en": "Everyday French",
+          "ru": "Повседневный французский"
+        },
+        "character_or_artist": {
+          "en": "everyday situations",
+          "ru": "повседневные ситуации"
+        },
+        "year": null,
+        "type": "everyday"
+      },
+      "difficulty": "easy",
+      "slang_optional": false,
+      "casual": false,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "ʒə pø peje paʁ kaʁt",
+      "cards": [
+        "fr.rule.eu-oeu",
+        "fr.rule.e-endings",
+        "fr.rule.silent-final-letters"
+      ],
+      "annotations": [
+        {
+          "span": "peux",
+          "pronunciation": "pø",
+          "why": {
+            "en": "eu = closed [ø], x silent",
+            "ru": "eu — закрытый [ø], x не читается"
+          },
+          "card": "fr.rule.eu-oeu"
+        },
+        {
+          "span": "payer",
+          "pronunciation": "peje",
+          "why": {
+            "en": "ay before a vowel = [ɛj]/[ej]; er = [e]",
+            "ru": "ay перед гласной = [ɛj]/[ej]; er = [e]"
+          },
+          "card": "fr.rule.e-endings"
+        },
+        {
+          "span": "carte",
+          "pronunciation": "kaʁt",
+          "why": {
+            "en": "final e silent, t heard",
+            "ru": "конечная e не читается, t слышно"
+          },
+          "card": "fr.rule.silent-final-letters"
+        }
+      ],
+      "translation": {
+        "en": "Can I pay by card?",
+        "ru": "Можно оплатить картой?"
+      },
+      "meanings": [
+        {
+          "term": "payer par carte",
+          "meaning": {
+            "en": "to pay by card",
+            "ru": "платить картой"
+          }
+        }
+      ],
+      "voice": "Jeanne"
+    },
+    {
+      "id": "fr.phrase.daily-souci",
+      "text": "Pas de souci, ça marche.",
+      "source": {
+        "work": {
+          "en": "Everyday French",
+          "ru": "Повседневный французский"
+        },
+        "character_or_artist": {
+          "en": "everyday situations",
+          "ru": "повседневные ситуации"
+        },
+        "year": null,
+        "type": "everyday"
+      },
+      "difficulty": "easy",
+      "slang_optional": false,
+      "casual": false,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "pa d(ə) susi sa maʁʃ",
+      "cards": [
+        "fr.sentence.e-caduc",
+        "fr.rule.c-g-soft-hard",
+        "fr.sound.sh-zh"
+      ],
+      "annotations": [
+        {
+          "span": "Pas de",
+          "pronunciation": "pad",
+          "why": {
+            "en": "the e of de usually drops",
+            "ru": "e в слове de обычно выпадает"
+          },
+          "card": "fr.sentence.e-caduc"
+        },
+        {
+          "span": "souci",
+          "pronunciation": "susi",
+          "why": {
+            "en": "ou = [u], c before i = [s]",
+            "ru": "ou = [u], c перед i = [s]"
+          },
+          "card": "fr.rule.c-g-soft-hard"
+        },
+        {
+          "span": "marche",
+          "pronunciation": "maʁʃ",
+          "why": {
+            "en": "ch = [ʃ]",
+            "ru": "ch = [ʃ]"
+          },
+          "card": "fr.sound.sh-zh"
+        }
+      ],
+      "translation": {
+        "en": "No worries, that works.",
+        "ru": "Без проблем, договорились."
+      },
+      "meanings": [
+        {
+          "term": "pas de souci",
+          "meaning": {
+            "en": "no problem",
+            "ru": "без проблем"
+          }
+        },
+        {
+          "term": "ça marche",
+          "meaning": {
+            "en": "deal, that works",
+            "ru": "идёт, договорились"
+          }
+        }
+      ],
+      "voice": "Victor"
+    },
+    {
+      "id": "fr.phrase.daily-journee",
+      "text": "Bonne journée, à tout à l'heure !",
+      "source": {
+        "work": {
+          "en": "Everyday French",
+          "ru": "Повседневный французский"
+        },
+        "character_or_artist": {
+          "en": "everyday situations",
+          "ru": "повседневные ситуации"
+        },
+        "year": null,
+        "type": "everyday"
+      },
+      "difficulty": "medium",
+      "slang_optional": false,
+      "casual": false,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "bɔn ʒuʁne a tu.t‿a lœʁ",
+      "cards": [
+        "fr.rule.nasal-or-not",
+        "fr.sentence.liaison-mandatory",
+        "fr.rule.h-muet-aspire"
+      ],
+      "annotations": [
+        {
+          "span": "Bonne",
+          "pronunciation": "bɔn",
+          "why": {
+            "en": "nn: no nasal vowel",
+            "ru": "nn: носового гласного нет"
+          },
+          "card": "fr.rule.nasal-or-not"
+        },
+        {
+          "span": "tout à",
+          "pronunciation": "tu.ta",
+          "why": {
+            "en": "liaison: the t of tout is heard",
+            "ru": "связывание: t в слове tout слышно"
+          },
+          "card": "fr.sentence.liaison-mandatory"
+        },
+        {
+          "span": "l'heure",
+          "pronunciation": "lœʁ",
+          "why": {
+            "en": "h silent, eu = open [œ]",
+            "ru": "h не читается, eu — открытый [œ]"
+          },
+          "card": "fr.rule.h-muet-aspire"
+        }
+      ],
+      "translation": {
+        "en": "Have a good day, see you later!",
+        "ru": "Хорошего дня, до скорого!"
+      },
+      "meanings": [
+        {
+          "term": "à tout à l'heure",
+          "meaning": {
+            "en": "see you in a bit (the same day)",
+            "ru": "до скорого (в тот же день)"
+          }
+        }
+      ],
+      "voice": "Lucie"
+    },
+    {
+      "id": "fr.phrase.daily-repeter",
+      "text": "Désolé, vous pouvez répéter plus lentement ?",
+      "source": {
+        "work": {
+          "en": "Everyday French",
+          "ru": "Повседневный французский"
+        },
+        "character_or_artist": {
+          "en": "everyday situations",
+          "ru": "повседневные ситуации"
+        },
+        "year": null,
+        "type": "everyday"
+      },
+      "difficulty": "medium",
+      "slang_optional": false,
+      "casual": false,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "dezɔle vu puve ʁepete ply lɑ̃tmɑ̃",
+      "cards": [
+        "fr.rule.s-z",
+        "fr.rule.silent-final-letters",
+        "fr.sound.an"
+      ],
+      "annotations": [
+        {
+          "span": "Désolé",
+          "pronunciation": "dezɔle",
+          "why": {
+            "en": "s between vowels = [z]",
+            "ru": "s между гласными = [z]"
+          },
+          "card": "fr.rule.s-z"
+        },
+        {
+          "span": "plus",
+          "pronunciation": "ply",
+          "why": {
+            "en": "here the s of plus is silent",
+            "ru": "здесь s в plus не читается"
+          },
+          "card": "fr.rule.silent-final-letters"
+        },
+        {
+          "span": "lentement",
+          "pronunciation": "lɑ̃tmɑ̃",
+          "why": {
+            "en": "en = [ɑ̃]; the middle e drops",
+            "ru": "en = [ɑ̃]; среднее e выпадает"
+          },
+          "card": "fr.sound.an"
+        }
+      ],
+      "translation": {
+        "en": "Sorry, could you repeat that more slowly?",
+        "ru": "Простите, можете повторить помедленнее?"
+      },
+      "meanings": [
+        {
+          "term": "répéter",
+          "meaning": {
+            "en": "to repeat",
+            "ru": "повторить"
+          }
+        }
+      ],
+      "voice": "Hugo"
+    },
+    {
+      "id": "fr.phrase.daily-rendez-vous",
+      "text": "J'ai rendez-vous à deux heures et quart.",
+      "source": {
+        "work": {
+          "en": "Everyday French",
+          "ru": "Повседневный французский"
+        },
+        "character_or_artist": {
+          "en": "everyday situations",
+          "ru": "повседневные ситуации"
+        },
+        "year": null,
+        "type": "everyday"
+      },
+      "difficulty": "hard",
+      "slang_optional": false,
+      "casual": false,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "ʒe ʁɑ̃devu a dø.z‿œʁ e kaʁ",
+      "cards": [
+        "fr.rule.elision",
+        "fr.rule.numbers",
+        "fr.rule.silent-final-letters"
+      ],
+      "annotations": [
+        {
+          "span": "J'ai",
+          "pronunciation": "ʒe",
+          "why": {
+            "en": "je + ai → j'ai",
+            "ru": "je + ai → j'ai"
+          },
+          "card": "fr.rule.elision"
+        },
+        {
+          "span": "deux heures",
+          "pronunciation": "dø.zœʁ",
+          "why": {
+            "en": "liaison: x sounds [z]",
+            "ru": "связывание: x звучит как [z]"
+          },
+          "card": "fr.rule.numbers"
+        },
+        {
+          "span": "quart",
+          "pronunciation": "kaʁ",
+          "why": {
+            "en": "qu = [k], final t silent",
+            "ru": "qu = [k], конечная t не читается"
+          },
+          "card": "fr.rule.silent-final-letters"
+        }
+      ],
+      "translation": {
+        "en": "I have an appointment at a quarter past two.",
+        "ru": "У меня встреча в четверть третьего."
+      },
+      "meanings": [
+        {
+          "term": "et quart",
+          "meaning": {
+            "en": "and a quarter",
+            "ru": "с четвертью"
+          }
+        }
+      ],
+      "voice": "Victoire"
+    },
+    {
+      "id": "fr.phrase.daily-ca-va",
+      "text": "Ça va ? Oui, tranquille, et toi ?",
+      "source": {
+        "work": {
+          "en": "Everyday French",
+          "ru": "Повседневный французский"
+        },
+        "character_or_artist": {
+          "en": "everyday situations",
+          "ru": "повседневные ситуации"
+        },
+        "year": null,
+        "type": "everyday"
+      },
+      "difficulty": "easy",
+      "slang_optional": false,
+      "casual": false,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "sa va wi tʁɑ̃kil e twa",
+      "cards": [
+        "fr.sound.w",
+        "fr.rule.ill-il",
+        "fr.sentence.liaison-forbidden"
+      ],
+      "annotations": [
+        {
+          "span": "Oui",
+          "pronunciation": "wi",
+          "why": {
+            "en": "ou + vowel = [w]",
+            "ru": "ou + гласная = [w]"
+          },
+          "card": "fr.sound.w"
+        },
+        {
+          "span": "tranquille",
+          "pronunciation": "tʁɑ̃kil",
+          "why": {
+            "en": "here ille = [il], not [ij]",
+            "ru": "здесь ille = [il], а не [ij]"
+          },
+          "card": "fr.rule.ill-il"
+        },
+        {
+          "span": "et toi",
+          "pronunciation": "e twa",
+          "why": {
+            "en": "never link after et",
+            "ru": "после et не связывают никогда"
+          },
+          "card": "fr.sentence.liaison-forbidden"
+        }
+      ],
+      "translation": {
+        "en": "How's it going? Yeah, fine, and you?",
+        "ru": "Как дела? Нормально, а у тебя?"
+      },
+      "meanings": [
+        {
+          "term": "tranquille",
+          "meaning": {
+            "en": "calm, fine",
+            "ru": "спокойно, нормально"
+          }
+        }
+      ],
+      "voice": "Maxime"
+    },
+    {
+      "id": "fr.phrase.daily-regarde",
+      "text": "Non merci, je regarde seulement.",
+      "source": {
+        "work": {
+          "en": "Everyday French",
+          "ru": "Повседневный французский"
+        },
+        "character_or_artist": {
+          "en": "everyday situations",
+          "ru": "повседневные ситуации"
+        },
+        "year": null,
+        "type": "everyday"
+      },
+      "difficulty": "medium",
+      "slang_optional": false,
+      "casual": false,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "nɔ̃ mɛʁsi ʒə ʁ(ə)ɡaʁd sœlmɑ̃",
+      "cards": [
+        "fr.sound.r",
+        "fr.sentence.e-caduc-chains",
+        "fr.rule.eu-oeu"
+      ],
+      "annotations": [
+        {
+          "span": "merci",
+          "pronunciation": "mɛʁsi",
+          "why": {
+            "en": "French R before a consonant: keep it soft",
+            "ru": "французский R перед согласным: держите его мягким"
+          },
+          "card": "fr.sound.r"
+        },
+        {
+          "span": "je regarde",
+          "pronunciation": "ʒə ʁɡaʁd",
+          "why": {
+            "en": "one of two light e's drops",
+            "ru": "из двух слабых e одно выпадает"
+          },
+          "card": "fr.sentence.e-caduc-chains"
+        },
+        {
+          "span": "seulement",
+          "pronunciation": "sœlmɑ̃",
+          "why": {
+            "en": "eu = [œ]",
+            "ru": "eu = [œ]"
+          },
+          "card": "fr.rule.eu-oeu"
+        }
+      ],
+      "translation": {
+        "en": "No thanks, I'm just looking.",
+        "ru": "Нет, спасибо, я просто смотрю."
+      },
+      "meanings": [
+        {
+          "term": "je regarde",
+          "meaning": {
+            "en": "I'm (just) looking, in a shop",
+            "ru": "я (только) смотрю, в магазине"
+          }
+        }
+      ],
+      "voice": "Manon"
+    },
+    {
+      "id": "fr.phrase.daily-train",
+      "text": "Le prochain train part à quelle heure ?",
+      "source": {
+        "work": {
+          "en": "Everyday French",
+          "ru": "Повседневный французский"
+        },
+        "character_or_artist": {
+          "en": "everyday situations",
+          "ru": "повседневные ситуации"
+        },
+        "year": null,
+        "type": "everyday"
+      },
+      "difficulty": "medium",
+      "slang_optional": false,
+      "casual": false,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "lə pʁɔʃɛ̃ tʁɛ̃ paʁ a kɛl œʁ",
+      "cards": [
+        "fr.sound.in",
+        "fr.rule.silent-final-letters",
+        "fr.sentence.enchainement"
+      ],
+      "annotations": [
+        {
+          "span": "prochain train",
+          "pronunciation": "pʁɔʃɛ̃ tʁɛ̃",
+          "why": {
+            "en": "ain = [ɛ̃] twice",
+            "ru": "ain = [ɛ̃] дважды"
+          },
+          "card": "fr.sound.in"
+        },
+        {
+          "span": "part à",
+          "pronunciation": "paʁ a",
+          "why": {
+            "en": "no liaison needed: say [paʁ a]",
+            "ru": "связывание не нужно: говорите [paʁ a]"
+          },
+          "card": "fr.rule.silent-final-letters"
+        },
+        {
+          "span": "quelle heure",
+          "pronunciation": "kɛ.lœʁ",
+          "why": {
+            "en": "the l moves to the next word",
+            "ru": "звук l переходит к следующему слову"
+          },
+          "card": "fr.sentence.enchainement"
+        }
+      ],
+      "translation": {
+        "en": "What time does the next train leave?",
+        "ru": "Во сколько следующий поезд?"
+      },
+      "meanings": [
+        {
+          "term": "à quelle heure",
+          "meaning": {
+            "en": "at what time",
+            "ru": "в котором часу"
+          }
+        }
+      ],
+      "voice": "Antoine"
+    },
+    {
+      "id": "fr.phrase.daily-regale",
+      "text": "C'était délicieux, on s'est régalés.",
+      "source": {
+        "work": {
+          "en": "Everyday French",
+          "ru": "Повседневный французский"
+        },
+        "character_or_artist": {
+          "en": "everyday situations",
+          "ru": "повседневные ситуации"
+        },
+        "year": null,
+        "type": "everyday"
+      },
+      "difficulty": "hard",
+      "slang_optional": false,
+      "casual": false,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "setɛ delisjø ɔ̃ sɛ ʁeɡale",
+      "cards": [
+        "fr.sound.j",
+        "fr.rule.elision",
+        "fr.rule.c-g-soft-hard"
+      ],
+      "annotations": [
+        {
+          "span": "délicieux",
+          "pronunciation": "delisjø",
+          "why": {
+            "en": "i before a vowel = [j]; eux = [ø]",
+            "ru": "i перед гласной = [j]; eux = [ø]"
+          },
+          "card": "fr.sound.j"
+        },
+        {
+          "span": "on s'est",
+          "pronunciation": "ɔ̃ sɛ",
+          "why": {
+            "en": "se + est → s'est",
+            "ru": "se + est → s'est"
+          },
+          "card": "fr.rule.elision"
+        },
+        {
+          "span": "régalés",
+          "pronunciation": "ʁeɡale",
+          "why": {
+            "en": "g before a = hard [ɡ]",
+            "ru": "g перед a — твёрдое [ɡ]"
+          },
+          "card": "fr.rule.c-g-soft-hard"
+        }
+      ],
+      "translation": {
+        "en": "It was delicious, we really enjoyed it.",
+        "ru": "Было очень вкусно, мы получили огромное удовольствие."
+      },
+      "meanings": [
+        {
+          "term": "se régaler",
+          "meaning": {
+            "en": "to feast with pleasure",
+            "ru": "объедаться с удовольствием"
+          }
+        }
+      ],
+      "voice": "Jeanne"
+    },
+    {
+      "id": "fr.phrase.slang-flemme",
+      "text": "J'ai trop la flemme.",
+      "source": {
+        "work": {
+          "en": "Youth slang",
+          "ru": "Молодёжный сленг"
+        },
+        "character_or_artist": {
+          "en": "casual talk",
+          "ru": "разговорная речь"
+        },
+        "year": null,
+        "type": "slang"
+      },
+      "difficulty": "easy",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "ʒe tʁo la flɛm",
+      "cards": [
+        "fr.rule.elision",
+        "fr.rule.silent-final-letters",
+        "fr.rule.double-consonants"
+      ],
+      "annotations": [
+        {
+          "span": "J'ai",
+          "pronunciation": "ʒe",
+          "why": {
+            "en": "je + ai → j'ai",
+            "ru": "je + ai → j'ai"
+          },
+          "card": "fr.rule.elision"
+        },
+        {
+          "span": "trop",
+          "pronunciation": "tʁo",
+          "why": {
+            "en": "final p silent",
+            "ru": "конечная p не читается"
+          },
+          "card": "fr.rule.silent-final-letters"
+        },
+        {
+          "span": "flemme",
+          "pronunciation": "flɛm",
+          "why": {
+            "en": "e before a double consonant = [ɛ]",
+            "ru": "e перед двойной согласной = [ɛ]"
+          },
+          "card": "fr.rule.double-consonants"
+        }
+      ],
+      "translation": {
+        "en": "I really can't be bothered.",
+        "ru": "Мне так лень."
+      },
+      "meanings": [
+        {
+          "term": "avoir la flemme",
+          "meaning": {
+            "en": "to feel lazy, not be bothered",
+            "ru": "лениться, неохота"
+          }
+        }
+      ],
+      "voice": "Victor"
+    },
+    {
+      "id": "fr.phrase.slang-ouf",
+      "text": "C'est un truc de ouf !",
+      "source": {
+        "work": {
+          "en": "Youth slang",
+          "ru": "Молодёжный сленг"
+        },
+        "character_or_artist": {
+          "en": "casual talk",
+          "ru": "разговорная речь"
+        },
+        "year": null,
+        "type": "slang"
+      },
+      "difficulty": "easy",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "sɛ.t‿ɛ̃ tʁyk də uf",
+      "cards": [
+        "fr.appendix.verlan-slang",
+        "fr.rule.final-consonants-careful",
+        "fr.sentence.liaison-forbidden"
+      ],
+      "annotations": [
+        {
+          "span": "ouf",
+          "pronunciation": "uf",
+          "why": {
+            "en": "verlan of fou",
+            "ru": "верлан от fou"
+          },
+          "card": "fr.appendix.verlan-slang"
+        },
+        {
+          "span": "truc",
+          "pronunciation": "tʁyk",
+          "why": {
+            "en": "final c is heard",
+            "ru": "конечная c слышна"
+          },
+          "card": "fr.rule.final-consonants-careful"
+        },
+        {
+          "span": "de ouf",
+          "pronunciation": "də uf",
+          "why": {
+            "en": "no elision before ouf",
+            "ru": "перед ouf элизии нет"
+          },
+          "card": "fr.sentence.liaison-forbidden"
+        }
+      ],
+      "translation": {
+        "en": "That's insane!",
+        "ru": "Это что-то нереальное!"
+      },
+      "meanings": [
+        {
+          "term": "ouf",
+          "meaning": {
+            "en": "fou backwards: crazy",
+            "ru": "«fou» наоборот: безумный"
+          }
+        },
+        {
+          "term": "un truc de ouf",
+          "meaning": {
+            "en": "something unbelievable",
+            "ru": "нечто невероятное"
+          }
+        }
+      ],
+      "voice": "Lucie"
+    },
+    {
+      "id": "fr.phrase.slang-chelou",
+      "text": "Il est chelou, ce mec.",
+      "source": {
+        "work": {
+          "en": "Youth slang",
+          "ru": "Молодёжный сленг"
+        },
+        "character_or_artist": {
+          "en": "casual talk",
+          "ru": "разговорная речь"
+        },
+        "year": null,
+        "type": "slang"
+      },
+      "difficulty": "easy",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "il ɛ ʃəlu sə mɛk",
+      "cards": [
+        "fr.appendix.verlan-slang",
+        "fr.sound.sh-zh",
+        "fr.rule.final-consonants-careful"
+      ],
+      "annotations": [
+        {
+          "span": "chelou",
+          "pronunciation": "ʃəlu",
+          "why": {
+            "en": "verlan of louche",
+            "ru": "верлан от louche"
+          },
+          "card": "fr.appendix.verlan-slang"
+        },
+        {
+          "span": "chelou",
+          "pronunciation": "ʃəlu",
+          "why": {
+            "en": "ch = [ʃ]",
+            "ru": "ch = [ʃ]"
+          },
+          "card": "fr.sound.sh-zh"
+        },
+        {
+          "span": "mec",
+          "pronunciation": "mɛk",
+          "why": {
+            "en": "final c is heard",
+            "ru": "конечная c слышна"
+          },
+          "card": "fr.rule.final-consonants-careful"
+        }
+      ],
+      "translation": {
+        "en": "He's weird, that guy.",
+        "ru": "Странный он какой-то, этот парень."
+      },
+      "meanings": [
+        {
+          "term": "chelou",
+          "meaning": {
+            "en": "louche backwards: shady, strange",
+            "ru": "«louche» наоборот: подозрительный, странный"
+          }
+        },
+        {
+          "term": "mec",
+          "meaning": {
+            "en": "guy",
+            "ru": "парень"
+          }
+        }
+      ],
+      "voice": "Antoine"
+    },
+    {
+      "id": "fr.phrase.slang-inquiete",
+      "text": "T'inquiète, je gère.",
+      "source": {
+        "work": {
+          "en": "Youth slang",
+          "ru": "Молодёжный сленг"
+        },
+        "character_or_artist": {
+          "en": "casual talk",
+          "ru": "разговорная речь"
+        },
+        "year": null,
+        "type": "slang"
+      },
+      "difficulty": "easy",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "tɛ̃kjɛt ʒə ʒɛʁ",
+      "cards": [
+        "fr.appendix.ne-drop",
+        "fr.sound.in",
+        "fr.sound.sh-zh"
+      ],
+      "annotations": [
+        {
+          "span": "T'inquiète",
+          "pronunciation": "tɛ̃kjɛt",
+          "why": {
+            "en": "te → t', ne and pas dropped",
+            "ru": "te → t', ne и pas выпали"
+          },
+          "card": "fr.appendix.ne-drop"
+        },
+        {
+          "span": "T'inquiète",
+          "pronunciation": "tɛ̃kjɛt",
+          "why": {
+            "en": "in = [ɛ̃]",
+            "ru": "in = [ɛ̃]"
+          },
+          "card": "fr.sound.in"
+        },
+        {
+          "span": "je gère",
+          "pronunciation": "ʒə ʒɛʁ",
+          "why": {
+            "en": "j and soft g are the same sound",
+            "ru": "j и мягкое g — один и тот же звук"
+          },
+          "card": "fr.sound.sh-zh"
+        }
+      ],
+      "translation": {
+        "en": "Don't worry, I've got it.",
+        "ru": "Не парься, я разберусь."
+      },
+      "meanings": [
+        {
+          "term": "t'inquiète",
+          "meaning": {
+            "en": "don't worry (no ne, no pas)",
+            "ru": "не волнуйся (без ne и pas)"
+          }
+        },
+        {
+          "term": "je gère",
+          "meaning": {
+            "en": "I'll handle it, it's under control",
+            "ru": "справлюсь, всё под контролем"
+          }
+        }
+      ],
+      "voice": "Victoire"
+    },
+    {
+      "id": "fr.phrase.slang-chanme",
+      "text": "Ta soirée, c'était chanmé !",
+      "source": {
+        "work": {
+          "en": "Youth slang",
+          "ru": "Молодёжный сленг"
+        },
+        "character_or_artist": {
+          "en": "casual talk",
+          "ru": "разговорная речь"
+        },
+        "year": null,
+        "type": "slang"
+      },
+      "difficulty": "medium",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "ta swaʁe setɛ ʃɑ̃me",
+      "cards": [
+        "fr.rule.oi-oin",
+        "fr.appendix.verlan-slang",
+        "fr.sound.an"
+      ],
+      "annotations": [
+        {
+          "span": "soirée",
+          "pronunciation": "swaʁe",
+          "why": {
+            "en": "oi = [wa]",
+            "ru": "oi = [wa]"
+          },
+          "card": "fr.rule.oi-oin"
+        },
+        {
+          "span": "chanmé",
+          "pronunciation": "ʃɑ̃me",
+          "why": {
+            "en": "verlan of méchant",
+            "ru": "верлан от méchant"
+          },
+          "card": "fr.appendix.verlan-slang"
+        },
+        {
+          "span": "chanmé",
+          "pronunciation": "ʃɑ̃me",
+          "why": {
+            "en": "an = [ɑ̃]",
+            "ru": "an = [ɑ̃]"
+          },
+          "card": "fr.sound.an"
+        }
+      ],
+      "translation": {
+        "en": "Your party was amazing!",
+        "ru": "Твоя вечеринка была просто огонь!"
+      },
+      "meanings": [
+        {
+          "term": "chanmé",
+          "meaning": {
+            "en": "méchant backwards: awesome",
+            "ru": "«méchant» наоборот: крутой"
+          }
+        }
+      ],
+      "voice": "Maxime"
+    },
+    {
+      "id": "fr.phrase.slang-relou",
+      "text": "Arrête, t'es trop relou.",
+      "source": {
+        "work": {
+          "en": "Youth slang",
+          "ru": "Молодёжный сленг"
+        },
+        "character_or_artist": {
+          "en": "casual talk",
+          "ru": "разговорная речь"
+        },
+        "year": null,
+        "type": "slang"
+      },
+      "difficulty": "easy",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "aʁɛt tɛ tʁo ʁəlu",
+      "cards": [
+        "fr.appendix.casual-contractions",
+        "fr.appendix.verlan-slang",
+        "fr.sound.r"
+      ],
+      "annotations": [
+        {
+          "span": "t'es",
+          "pronunciation": "tɛ",
+          "why": {
+            "en": "tu es → t'es",
+            "ru": "tu es → t'es"
+          },
+          "card": "fr.appendix.casual-contractions"
+        },
+        {
+          "span": "relou",
+          "pronunciation": "ʁəlu",
+          "why": {
+            "en": "verlan of lourd",
+            "ru": "верлан от lourd"
+          },
+          "card": "fr.appendix.verlan-slang"
+        },
+        {
+          "span": "Arrête",
+          "pronunciation": "aʁɛt",
+          "why": {
+            "en": "ê = [ɛ], rr = one [ʁ]",
+            "ru": "ê = [ɛ], rr = один [ʁ]"
+          },
+          "card": "fr.sound.r"
+        }
+      ],
+      "translation": {
+        "en": "Stop it, you're so annoying.",
+        "ru": "Прекрати, ты так достаёшь."
+      },
+      "meanings": [
+        {
+          "term": "relou",
+          "meaning": {
+            "en": "lourd backwards: annoying",
+            "ru": "«lourd» наоборот: надоедливый"
+          }
+        }
+      ],
+      "voice": "Manon"
+    },
+    {
+      "id": "fr.phrase.slang-seum",
+      "text": "J'ai le seum, on a perdu.",
+      "source": {
+        "work": {
+          "en": "Youth slang",
+          "ru": "Молодёжный сленг"
+        },
+        "character_or_artist": {
+          "en": "casual talk",
+          "ru": "разговорная речь"
+        },
+        "year": null,
+        "type": "slang"
+      },
+      "difficulty": "medium",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "ʒe lə sœm ɔ̃.n‿a pɛʁdy",
+      "cards": [
+        "fr.rule.eu-oeu",
+        "fr.sentence.liaison-mandatory",
+        "fr.sound.y"
+      ],
+      "annotations": [
+        {
+          "span": "seum",
+          "pronunciation": "sœm",
+          "why": {
+            "en": "eu = [œ], m is heard",
+            "ru": "eu = [œ], m слышно"
+          },
+          "card": "fr.rule.eu-oeu"
+        },
+        {
+          "span": "on a",
+          "pronunciation": "ɔ̃.na",
+          "why": {
+            "en": "liaison: n is heard",
+            "ru": "связывание: n слышно"
+          },
+          "card": "fr.sentence.liaison-mandatory"
+        },
+        {
+          "span": "perdu",
+          "pronunciation": "pɛʁdy",
+          "why": {
+            "en": "u = [y]",
+            "ru": "u = [y]"
+          },
+          "card": "fr.sound.y"
+        }
+      ],
+      "translation": {
+        "en": "I'm gutted, we lost.",
+        "ru": "Я в бешенстве, мы проиграли."
+      },
+      "meanings": [
+        {
+          "term": "avoir le seum",
+          "meaning": {
+            "en": "to be angry or gutted (from the Arabic for “venom”)",
+            "ru": "злиться, быть расстроенным (арабское «яд»)"
+          }
+        }
+      ],
+      "voice": "Antoine"
+    },
+    {
+      "id": "fr.phrase.slang-bail",
+      "text": "C'est quoi ce bail ?",
+      "source": {
+        "work": {
+          "en": "Youth slang",
+          "ru": "Молодёжный сленг"
+        },
+        "character_or_artist": {
+          "en": "casual talk",
+          "ru": "разговорная речь"
+        },
+        "year": null,
+        "type": "slang"
+      },
+      "difficulty": "easy",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "sɛ kwa sə baj",
+      "cards": [
+        "fr.rule.oi-oin",
+        "fr.rule.ill-il",
+        "fr.sentence.intonation-questions"
+      ],
+      "annotations": [
+        {
+          "span": "quoi",
+          "pronunciation": "kwa",
+          "why": {
+            "en": "qu = [k], oi = [wa]",
+            "ru": "qu = [k], oi = [wa]"
+          },
+          "card": "fr.rule.oi-oin"
+        },
+        {
+          "span": "bail",
+          "pronunciation": "baj",
+          "why": {
+            "en": "ail = [aj]",
+            "ru": "ail = [aj]"
+          },
+          "card": "fr.rule.ill-il"
+        },
+        {
+          "span": "bail",
+          "pronunciation": "baj",
+          "why": {
+            "en": "question word inside: the voice rises on quoi or at the end",
+            "ru": "вопросительное слово внутри: голос поднимается на quoi или в конце"
+          },
+          "card": "fr.sentence.intonation-questions"
+        }
+      ],
+      "translation": {
+        "en": "What's all this about?",
+        "ru": "Это ещё что за дела?"
+      },
+      "meanings": [
+        {
+          "term": "bail",
+          "meaning": {
+            "en": "business, matter, story",
+            "ru": "дело, история, тема"
+          }
+        }
+      ],
+      "voice": "Jeanne"
+    },
+    {
+      "id": "fr.phrase.slang-grave",
+      "text": "Grave ! Moi aussi, j'kiffe de ouf.",
+      "source": {
+        "work": {
+          "en": "Youth slang",
+          "ru": "Молодёжный сленг"
+        },
+        "character_or_artist": {
+          "en": "casual talk",
+          "ru": "разговорная речь"
+        },
+        "year": null,
+        "type": "slang"
+      },
+      "difficulty": "medium",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "ɡʁav mwa osi ʃkif də uf",
+      "cards": [
+        "fr.rule.o-au-eau",
+        "fr.appendix.casual-assimilation",
+        "fr.appendix.verlan-slang"
+      ],
+      "annotations": [
+        {
+          "span": "aussi",
+          "pronunciation": "osi",
+          "why": {
+            "en": "au = [o], ss = [s]",
+            "ru": "au = [o], ss = [s]"
+          },
+          "card": "fr.rule.o-au-eau"
+        },
+        {
+          "span": "j'kiffe",
+          "pronunciation": "ʃkif",
+          "why": {
+            "en": "j before k turns into [ʃ]",
+            "ru": "j перед k превращается в [ʃ]"
+          },
+          "card": "fr.appendix.casual-assimilation"
+        },
+        {
+          "span": "de ouf",
+          "pronunciation": "də uf",
+          "why": {
+            "en": "ouf = verlan of fou",
+            "ru": "ouf — верлан от fou"
+          },
+          "card": "fr.appendix.verlan-slang"
+        }
+      ],
+      "translation": {
+        "en": "Totally! Me too, I'm mad about it.",
+        "ru": "Ещё бы! Я тоже дико это люблю."
+      },
+      "meanings": [
+        {
+          "term": "grave",
+          "meaning": {
+            "en": "totally, for sure",
+            "ru": "ещё как, точно"
+          }
+        },
+        {
+          "term": "kiffer",
+          "meaning": {
+            "en": "to love (from Arabic)",
+            "ru": "обожать (из арабского)"
+          }
+        }
+      ],
+      "voice": "Manon"
+    },
+    {
+      "id": "fr.phrase.slang-wesh",
+      "text": "Wesh, ça dit quoi, frérot ?",
+      "source": {
+        "work": {
+          "en": "Youth slang",
+          "ru": "Молодёжный сленг"
+        },
+        "character_or_artist": {
+          "en": "casual talk",
+          "ru": "разговорная речь"
+        },
+        "year": null,
+        "type": "slang"
+      },
+      "difficulty": "medium",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "wɛʃ sa di kwa fʁeʁo",
+      "cards": [
+        "fr.sound.w",
+        "fr.rule.silent-final-letters",
+        "fr.sound.r"
+      ],
+      "annotations": [
+        {
+          "span": "Wesh",
+          "pronunciation": "wɛʃ",
+          "why": {
+            "en": "w = [w], sh = [ʃ]",
+            "ru": "w = [w], sh = [ʃ]"
+          },
+          "card": "fr.sound.w"
+        },
+        {
+          "span": "dit",
+          "pronunciation": "di",
+          "why": {
+            "en": "final t silent",
+            "ru": "конечная t не читается"
+          },
+          "card": "fr.rule.silent-final-letters"
+        },
+        {
+          "span": "frérot",
+          "pronunciation": "fʁeʁo",
+          "why": {
+            "en": "two French R's, final t silent",
+            "ru": "два французских R, конечная t не читается"
+          },
+          "card": "fr.sound.r"
+        }
+      ],
+      "translation": {
+        "en": "Yo, what's up, bro?",
+        "ru": "Йо, как оно, братан?"
+      },
+      "meanings": [
+        {
+          "term": "wesh",
+          "meaning": {
+            "en": "hey, yo",
+            "ru": "привет, эй"
+          }
+        },
+        {
+          "term": "ça dit quoi",
+          "meaning": {
+            "en": "what's up",
+            "ru": "как дела"
+          }
+        },
+        {
+          "term": "frérot",
+          "meaning": {
+            "en": "bro",
+            "ru": "братишка"
+          }
+        }
+      ],
+      "voice": "Lucie"
+    },
+    {
+      "id": "fr.phrase.slang-chuis",
+      "text": "Chuis crevé, j'vais m'pieuter.",
+      "source": {
+        "work": {
+          "en": "Youth slang",
+          "ru": "Молодёжный сленг"
+        },
+        "character_or_artist": {
+          "en": "casual talk",
+          "ru": "разговорная речь"
+        },
+        "year": null,
+        "type": "slang"
+      },
+      "difficulty": "hard",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "ʃɥi kʁəve ʒvɛ mpjøte",
+      "cards": [
+        "fr.appendix.casual-assimilation",
+        "fr.sentence.e-caduc",
+        "fr.sound.j"
+      ],
+      "annotations": [
+        {
+          "span": "Chuis",
+          "pronunciation": "ʃɥi",
+          "why": {
+            "en": "je suis merges into [ʃɥi]",
+            "ru": "je suis сливается в [ʃɥi]"
+          },
+          "card": "fr.appendix.casual-assimilation"
+        },
+        {
+          "span": "j'vais",
+          "pronunciation": "ʒvɛ",
+          "why": {
+            "en": "the e of je drops",
+            "ru": "e в слове je выпадает"
+          },
+          "card": "fr.sentence.e-caduc"
+        },
+        {
+          "span": "pieuter",
+          "pronunciation": "pjøte",
+          "why": {
+            "en": "i before a vowel = [j]",
+            "ru": "i перед гласной = [j]"
+          },
+          "card": "fr.sound.j"
+        }
+      ],
+      "translation": {
+        "en": "I'm wrecked, I'm going to crash.",
+        "ru": "Я вымотался, пойду завалюсь спать."
+      },
+      "meanings": [
+        {
+          "term": "crevé",
+          "meaning": {
+            "en": "dead tired",
+            "ru": "смертельно уставший"
+          }
+        },
+        {
+          "term": "se pieuter",
+          "meaning": {
+            "en": "to hit the sack",
+            "ru": "завалиться спать"
+          }
+        }
+      ],
+      "voice": "Hugo"
+    },
+    {
+      "id": "fr.phrase.slang-meuf",
+      "text": "La meuf, elle est trop stylée.",
+      "source": {
+        "work": {
+          "en": "Youth slang",
+          "ru": "Молодёжный сленг"
+        },
+        "character_or_artist": {
+          "en": "casual talk",
+          "ru": "разговорная речь"
+        },
+        "year": null,
+        "type": "slang"
+      },
+      "difficulty": "easy",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "la mœf ɛl ɛ tʁo stile",
+      "cards": [
+        "fr.appendix.verlan-slang",
+        "fr.sentence.enchainement",
+        "fr.rule.silent-final-letters"
+      ],
+      "annotations": [
+        {
+          "span": "meuf",
+          "pronunciation": "mœf",
+          "why": {
+            "en": "verlan of femme",
+            "ru": "верлан от femme"
+          },
+          "card": "fr.appendix.verlan-slang"
+        },
+        {
+          "span": "elle est",
+          "pronunciation": "ɛ.lɛ",
+          "why": {
+            "en": "the l moves to the next word",
+            "ru": "звук l переходит к следующему слову"
+          },
+          "card": "fr.sentence.enchainement"
+        },
+        {
+          "span": "stylée",
+          "pronunciation": "stile",
+          "why": {
+            "en": "final e silent",
+            "ru": "конечная e не читается"
+          },
+          "card": "fr.rule.silent-final-letters"
+        }
+      ],
+      "translation": {
+        "en": "That girl is really stylish.",
+        "ru": "Эта девчонка очень стильная."
+      },
+      "meanings": [
+        {
+          "term": "meuf",
+          "meaning": {
+            "en": "femme backwards: girl, woman",
+            "ru": "«femme» наоборот: девушка"
+          }
+        },
+        {
+          "term": "stylé",
+          "meaning": {
+            "en": "cool, stylish",
+            "ru": "крутой, стильный"
+          }
+        }
+      ],
+      "voice": "Victoire"
+    },
+    {
+      "id": "fr.phrase.slang-thune",
+      "text": "J'ai plus une thune, c'est la galère.",
+      "source": {
+        "work": {
+          "en": "Youth slang",
+          "ru": "Молодёжный сленг"
+        },
+        "character_or_artist": {
+          "en": "casual talk",
+          "ru": "разговорная речь"
+        },
+        "year": null,
+        "type": "slang"
+      },
+      "difficulty": "medium",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "ʒe ply yn tyn sɛ la ɡalɛʁ",
+      "cards": [
+        "fr.appendix.ne-drop",
+        "fr.sound.y",
+        "fr.sound.eh"
+      ],
+      "annotations": [
+        {
+          "span": "J'ai plus",
+          "pronunciation": "ʒe ply",
+          "why": {
+            "en": "ne dropped; plus = no more, s silent",
+            "ru": "ne выпало; plus = «больше не», s не читается"
+          },
+          "card": "fr.appendix.ne-drop"
+        },
+        {
+          "span": "une thune",
+          "pronunciation": "yn tyn",
+          "why": {
+            "en": "u = [y] twice; th = [t]",
+            "ru": "u = [y] дважды; th = [t]"
+          },
+          "card": "fr.sound.y"
+        },
+        {
+          "span": "galère",
+          "pronunciation": "ɡalɛʁ",
+          "why": {
+            "en": "è = [ɛ]",
+            "ru": "è = [ɛ]"
+          },
+          "card": "fr.sound.eh"
+        }
+      ],
+      "translation": {
+        "en": "I'm totally broke, it's a nightmare.",
+        "ru": "У меня ни гроша, вот засада."
+      },
+      "meanings": [
+        {
+          "term": "thune",
+          "meaning": {
+            "en": "money, cash",
+            "ru": "деньги, бабки"
+          }
+        },
+        {
+          "term": "galère",
+          "meaning": {
+            "en": "hassle, trouble",
+            "ru": "засада, трудности"
+          }
+        }
+      ],
+      "voice": "Maxime"
+    },
+    {
+      "id": "fr.phrase.slang-capte",
+      "text": "Vas-y, on s'capte plus tard.",
+      "source": {
+        "work": {
+          "en": "Youth slang",
+          "ru": "Молодёжный сленг"
+        },
+        "character_or_artist": {
+          "en": "casual talk",
+          "ru": "разговорная речь"
+        },
+        "year": null,
+        "type": "slang"
+      },
+      "difficulty": "medium",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "vazi ɔ̃ skapt ply taʁ",
+      "cards": [
+        "fr.sentence.liaison-mandatory",
+        "fr.sentence.e-caduc",
+        "fr.rule.silent-final-letters"
+      ],
+      "annotations": [
+        {
+          "span": "Vas-y",
+          "pronunciation": "vazi",
+          "why": {
+            "en": "liaison: s sounds [z]",
+            "ru": "связывание: s звучит как [z]"
+          },
+          "card": "fr.sentence.liaison-mandatory"
+        },
+        {
+          "span": "s'capte",
+          "pronunciation": "skapt",
+          "why": {
+            "en": "the e of se drops; p and t both heard",
+            "ru": "e в se выпадает; p и t слышны"
+          },
+          "card": "fr.sentence.e-caduc"
+        },
+        {
+          "span": "plus tard",
+          "pronunciation": "ply taʁ",
+          "why": {
+            "en": "final d silent",
+            "ru": "конечная d не читается"
+          },
+          "card": "fr.rule.silent-final-letters"
+        }
+      ],
+      "translation": {
+        "en": "Go on, catch you later.",
+        "ru": "Давай, пересечёмся позже."
+      },
+      "meanings": [
+        {
+          "term": "se capter",
+          "meaning": {
+            "en": "to meet up, get in touch",
+            "ru": "увидеться, связаться"
+          }
+        },
+        {
+          "term": "vas-y",
+          "meaning": {
+            "en": "go on, all right",
+            "ru": "давай, ладно"
+          }
+        }
+      ],
+      "voice": "Manon"
+    },
+    {
+      "id": "fr.phrase.vulgar-putain",
+      "text": "Putain, j'ai oublié mes clés !",
+      "source": {
+        "work": {
+          "en": "Strong language",
+          "ru": "Крепкие выражения"
+        },
+        "character_or_artist": {
+          "en": "vulgar, listen before you use it",
+          "ru": "грубо: сначала послушайте, потом употребляйте"
+        },
+        "year": null,
+        "type": "vulgar"
+      },
+      "difficulty": "easy",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "pytɛ̃ ʒe ublije me kle",
+      "cards": [
+        "fr.sound.in",
+        "fr.sound.j",
+        "fr.rule.e-endings"
+      ],
+      "annotations": [
+        {
+          "span": "Putain",
+          "pronunciation": "pytɛ̃",
+          "why": {
+            "en": "u = [y], ain = [ɛ̃]",
+            "ru": "u = [y], ain = [ɛ̃]"
+          },
+          "card": "fr.sound.in"
+        },
+        {
+          "span": "oublié",
+          "pronunciation": "ublije",
+          "why": {
+            "en": "ou = [u]; li + vowel adds [j]",
+            "ru": "ou = [u]; li + гласная добавляет [j]"
+          },
+          "card": "fr.sound.j"
+        },
+        {
+          "span": "mes clés",
+          "pronunciation": "me kle",
+          "why": {
+            "en": "es and és = [e]",
+            "ru": "es и és = [e]"
+          },
+          "card": "fr.rule.e-endings"
+        }
+      ],
+      "translation": {
+        "en": "Damn it, I forgot my keys!",
+        "ru": "Блин (чёрт), я забыл ключи!"
+      },
+      "meanings": [
+        {
+          "term": "putain",
+          "meaning": {
+            "en": "a rude “damn”; very common",
+            "ru": "грубое «чёрт», «блин»; очень частое"
+          }
+        }
+      ],
+      "voice": "Antoine"
+    },
+    {
+      "id": "fr.phrase.vulgar-merde",
+      "text": "Oh merde, c'est pas vrai !",
+      "source": {
+        "work": {
+          "en": "Strong language",
+          "ru": "Крепкие выражения"
+        },
+        "character_or_artist": {
+          "en": "vulgar, listen before you use it",
+          "ru": "грубо: сначала послушайте, потом употребляйте"
+        },
+        "year": null,
+        "type": "vulgar"
+      },
+      "difficulty": "easy",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "o mɛʁd sɛ pa vʁɛ",
+      "cards": [
+        "fr.sound.r",
+        "fr.appendix.ne-drop",
+        "fr.rule.ai-ei"
+      ],
+      "annotations": [
+        {
+          "span": "merde",
+          "pronunciation": "mɛʁd",
+          "why": {
+            "en": "e before two consonants = [ɛ]; d heard",
+            "ru": "e перед двумя согласными = [ɛ]; d слышно"
+          },
+          "card": "fr.sound.r"
+        },
+        {
+          "span": "c'est pas",
+          "pronunciation": "sɛ pa",
+          "why": {
+            "en": "ne dropped",
+            "ru": "ne выпало"
+          },
+          "card": "fr.appendix.ne-drop"
+        },
+        {
+          "span": "vrai",
+          "pronunciation": "vʁɛ",
+          "why": {
+            "en": "ai = [ɛ]",
+            "ru": "ai = [ɛ]"
+          },
+          "card": "fr.rule.ai-ei"
+        }
+      ],
+      "translation": {
+        "en": "Oh shit, you're kidding!",
+        "ru": "О чёрт, да ладно!"
+      },
+      "meanings": [
+        {
+          "term": "merde",
+          "meaning": {
+            "en": "a rude “damn”",
+            "ru": "грубое «чёрт»"
+          }
+        }
+      ],
+      "voice": "Jeanne"
+    },
+    {
+      "id": "fr.phrase.vulgar-chier",
+      "text": "Ça me fait chier, ce boulot.",
+      "source": {
+        "work": {
+          "en": "Strong language",
+          "ru": "Крепкие выражения"
+        },
+        "character_or_artist": {
+          "en": "vulgar, listen before you use it",
+          "ru": "грубо: сначала послушайте, потом употребляйте"
+        },
+        "year": null,
+        "type": "vulgar"
+      },
+      "difficulty": "medium",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "sam fɛ ʃje sə bulo",
+      "cards": [
+        "fr.sentence.e-caduc",
+        "fr.sound.j",
+        "fr.rule.silent-final-letters"
+      ],
+      "annotations": [
+        {
+          "span": "Ça me",
+          "pronunciation": "sam",
+          "why": {
+            "en": "the e of me drops",
+            "ru": "e в me выпадает"
+          },
+          "card": "fr.sentence.e-caduc"
+        },
+        {
+          "span": "chier",
+          "pronunciation": "ʃje",
+          "why": {
+            "en": "one syllable with [j]",
+            "ru": "один слог с [j]"
+          },
+          "card": "fr.sound.j"
+        },
+        {
+          "span": "boulot",
+          "pronunciation": "bulo",
+          "why": {
+            "en": "final t silent",
+            "ru": "конечная t не читается"
+          },
+          "card": "fr.rule.silent-final-letters"
+        }
+      ],
+      "translation": {
+        "en": "This job pisses me off.",
+        "ru": "Меня эта работа бесит."
+      },
+      "meanings": [
+        {
+          "term": "faire chier",
+          "meaning": {
+            "en": "(rude) to annoy, to piss off",
+            "ru": "(грубо) бесить, доставать"
+          }
+        },
+        {
+          "term": "boulot",
+          "meaning": {
+            "en": "work, job (casual)",
+            "ru": "работа (разг.)"
+          }
+        }
+      ],
+      "voice": "Manon"
+    },
+    {
+      "id": "fr.phrase.vulgar-foutre",
+      "text": "J'en ai rien à foutre.",
+      "source": {
+        "work": {
+          "en": "Strong language",
+          "ru": "Крепкие выражения"
+        },
+        "character_or_artist": {
+          "en": "vulgar, listen before you use it",
+          "ru": "грубо: сначала послушайте, потом употребляйте"
+        },
+        "year": null,
+        "type": "vulgar"
+      },
+      "difficulty": "medium",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "ʒɑ̃.n‿e ʁjɛ̃ a futʁ",
+      "cards": [
+        "fr.sentence.liaison-mandatory",
+        "fr.sound.in",
+        "fr.sound.u"
+      ],
+      "annotations": [
+        {
+          "span": "J'en ai",
+          "pronunciation": "ʒɑ̃.ne",
+          "why": {
+            "en": "liaison: n is heard",
+            "ru": "связывание: n слышно"
+          },
+          "card": "fr.sentence.liaison-mandatory"
+        },
+        {
+          "span": "rien",
+          "pronunciation": "ʁjɛ̃",
+          "why": {
+            "en": "ien = [jɛ̃]",
+            "ru": "ien = [jɛ̃]"
+          },
+          "card": "fr.sound.in"
+        },
+        {
+          "span": "foutre",
+          "pronunciation": "futʁ",
+          "why": {
+            "en": "ou = [u]",
+            "ru": "ou = [u]"
+          },
+          "card": "fr.sound.u"
+        }
+      ],
+      "translation": {
+        "en": "I don't give a damn.",
+        "ru": "Мне вообще плевать."
+      },
+      "meanings": [
+        {
+          "term": "n'en avoir rien à foutre",
+          "meaning": {
+            "en": "(rude) not to give a damn",
+            "ru": "(грубо) плевать"
+          }
+        }
+      ],
+      "voice": "Lucie"
+    },
+    {
+      "id": "fr.phrase.vulgar-gueule",
+      "text": "Ferme ta gueule !",
+      "source": {
+        "work": {
+          "en": "Strong language",
+          "ru": "Крепкие выражения"
+        },
+        "character_or_artist": {
+          "en": "vulgar, listen before you use it",
+          "ru": "грубо: сначала послушайте, потом употребляйте"
+        },
+        "year": null,
+        "type": "vulgar"
+      },
+      "difficulty": "easy",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "fɛʁm ta ɡœl",
+      "cards": [
+        "fr.rule.eu-oeu",
+        "fr.sound.l"
+      ],
+      "annotations": [
+        {
+          "span": "gueule",
+          "pronunciation": "ɡœl",
+          "why": {
+            "en": "gu = hard [ɡ], eu = [œ]",
+            "ru": "gu — твёрдое [ɡ], eu = [œ]"
+          },
+          "card": "fr.rule.eu-oeu"
+        },
+        {
+          "span": "gueule",
+          "pronunciation": "ɡœl",
+          "why": {
+            "en": "clear French l",
+            "ru": "ясный французский l"
+          },
+          "card": "fr.sound.l"
+        }
+      ],
+      "translation": {
+        "en": "Shut your mouth! (very rude)",
+        "ru": "Заткнись! (очень грубо)"
+      },
+      "meanings": [
+        {
+          "term": "ferme ta gueule",
+          "meaning": {
+            "en": "(very rude) shut up",
+            "ru": "(очень грубо) заткнись"
+          }
+        }
+      ],
+      "voice": "Hugo"
+    },
+    {
+      "id": "fr.phrase.vulgar-bordel",
+      "text": "C'est quoi ce bordel ?",
+      "source": {
+        "work": {
+          "en": "Strong language",
+          "ru": "Крепкие выражения"
+        },
+        "character_or_artist": {
+          "en": "vulgar, listen before you use it",
+          "ru": "грубо: сначала послушайте, потом употребляйте"
+        },
+        "year": null,
+        "type": "vulgar"
+      },
+      "difficulty": "easy",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "sɛ kwa sə bɔʁdɛl",
+      "cards": [
+        "fr.rule.oi-oin",
+        "fr.rule.final-consonants-careful"
+      ],
+      "annotations": [
+        {
+          "span": "quoi",
+          "pronunciation": "kwa",
+          "why": {
+            "en": "oi = [wa]",
+            "ru": "oi = [wa]"
+          },
+          "card": "fr.rule.oi-oin"
+        },
+        {
+          "span": "bordel",
+          "pronunciation": "bɔʁdɛl",
+          "why": {
+            "en": "final l is heard",
+            "ru": "конечная l слышна"
+          },
+          "card": "fr.rule.final-consonants-careful"
+        }
+      ],
+      "translation": {
+        "en": "What the hell is this mess?",
+        "ru": "Это что за бардак?"
+      },
+      "meanings": [
+        {
+          "term": "bordel",
+          "meaning": {
+            "en": "(rude) mess; also an exclamation",
+            "ru": "(грубо) бардак; также восклицание"
+          }
+        }
+      ],
+      "voice": "Victoire"
+    },
+    {
+      "id": "fr.phrase.vulgar-chiant",
+      "text": "Il est vraiment chiant, ton frère.",
+      "source": {
+        "work": {
+          "en": "Strong language",
+          "ru": "Крепкие выражения"
+        },
+        "character_or_artist": {
+          "en": "vulgar, listen before you use it",
+          "ru": "грубо: сначала послушайте, потом употребляйте"
+        },
+        "year": null,
+        "type": "vulgar"
+      },
+      "difficulty": "medium",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "il ɛ vʁɛmɑ̃ ʃjɑ̃ tɔ̃ fʁɛʁ",
+      "cards": [
+        "fr.sound.an",
+        "fr.sound.sh-zh",
+        "fr.sound.on"
+      ],
+      "annotations": [
+        {
+          "span": "vraiment",
+          "pronunciation": "vʁɛmɑ̃",
+          "why": {
+            "en": "ent here is [ɑ̃]: it is not a verb",
+            "ru": "здесь ent = [ɑ̃]: это не глагол"
+          },
+          "card": "fr.sound.an"
+        },
+        {
+          "span": "chiant",
+          "pronunciation": "ʃjɑ̃",
+          "why": {
+            "en": "[ʃj] + nasal, t silent",
+            "ru": "[ʃj] + носовой, t не читается"
+          },
+          "card": "fr.sound.sh-zh"
+        },
+        {
+          "span": "ton",
+          "pronunciation": "tɔ̃",
+          "why": {
+            "en": "on = [ɔ̃]",
+            "ru": "on = [ɔ̃]"
+          },
+          "card": "fr.sound.on"
+        }
+      ],
+      "translation": {
+        "en": "Your brother is a real pain in the arse.",
+        "ru": "Твой брат реально достал."
+      },
+      "meanings": [
+        {
+          "term": "chiant",
+          "meaning": {
+            "en": "(rude) boring, annoying",
+            "ru": "(грубо) нудный, бесячий"
+          }
+        }
+      ],
+      "voice": "Maxime"
+    },
+    {
+      "id": "fr.phrase.vulgar-casse",
+      "text": "Allez, casse-toi, dégage !",
+      "source": {
+        "work": {
+          "en": "Strong language",
+          "ru": "Крепкие выражения"
+        },
+        "character_or_artist": {
+          "en": "vulgar, listen before you use it",
+          "ru": "грубо: сначала послушайте, потом употребляйте"
+        },
+        "year": null,
+        "type": "vulgar"
+      },
+      "difficulty": "medium",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "ale kas twa deɡaʒ",
+      "cards": [
+        "fr.rule.e-endings",
+        "fr.rule.oi-oin",
+        "fr.rule.c-g-soft-hard"
+      ],
+      "annotations": [
+        {
+          "span": "Allez",
+          "pronunciation": "ale",
+          "why": {
+            "en": "ez = [e]",
+            "ru": "ez = [e]"
+          },
+          "card": "fr.rule.e-endings"
+        },
+        {
+          "span": "casse-toi",
+          "pronunciation": "kas twa",
+          "why": {
+            "en": "oi = [wa]",
+            "ru": "oi = [wa]"
+          },
+          "card": "fr.rule.oi-oin"
+        },
+        {
+          "span": "dégage",
+          "pronunciation": "deɡaʒ",
+          "why": {
+            "en": "hard g, then soft g",
+            "ru": "сначала твёрдое g, потом мягкое"
+          },
+          "card": "fr.rule.c-g-soft-hard"
+        }
+      ],
+      "translation": {
+        "en": "Go on, get lost, clear off!",
+        "ru": "Давай, вали отсюда, проваливай!"
+      },
+      "meanings": [
+        {
+          "term": "se casser",
+          "meaning": {
+            "en": "(rude) to clear off",
+            "ru": "(грубо) свалить"
+          }
+        },
+        {
+          "term": "dégage",
+          "meaning": {
+            "en": "get lost",
+            "ru": "проваливай"
+          }
+        }
+      ],
+      "voice": "Manon"
+    },
+    {
+      "id": "fr.phrase.vulgar-connerie",
+      "text": "Arrête de dire des conneries.",
+      "source": {
+        "work": {
+          "en": "Strong language",
+          "ru": "Крепкие выражения"
+        },
+        "character_or_artist": {
+          "en": "vulgar, listen before you use it",
+          "ru": "грубо: сначала послушайте, потом употребляйте"
+        },
+        "year": null,
+        "type": "vulgar"
+      },
+      "difficulty": "medium",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "aʁɛt də diʁ de kɔnʁi",
+      "cards": [
+        "fr.rule.nasal-or-not",
+        "fr.rule.e-endings"
+      ],
+      "annotations": [
+        {
+          "span": "conneries",
+          "pronunciation": "kɔnʁi",
+          "why": {
+            "en": "nn: no nasal; the middle e drops",
+            "ru": "nn: носового нет; среднее e выпадает"
+          },
+          "card": "fr.rule.nasal-or-not"
+        },
+        {
+          "span": "des",
+          "pronunciation": "de",
+          "why": {
+            "en": "es = [e]",
+            "ru": "es = [e]"
+          },
+          "card": "fr.rule.e-endings"
+        }
+      ],
+      "translation": {
+        "en": "Stop talking crap.",
+        "ru": "Хватит нести чушь."
+      },
+      "meanings": [
+        {
+          "term": "connerie",
+          "meaning": {
+            "en": "(rude) nonsense, stupidity",
+            "ru": "(грубо) чушь, глупость"
+          }
+        }
+      ],
+      "voice": "Antoine"
+    },
+    {
+      "id": "fr.phrase.vulgar-branler",
+      "text": "J'ai rien branlé de la journée.",
+      "source": {
+        "work": {
+          "en": "Strong language",
+          "ru": "Крепкие выражения"
+        },
+        "character_or_artist": {
+          "en": "vulgar, listen before you use it",
+          "ru": "грубо: сначала послушайте, потом употребляйте"
+        },
+        "year": null,
+        "type": "vulgar"
+      },
+      "difficulty": "hard",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "ʒe ʁjɛ̃ bʁɑ̃le d(ə) la ʒuʁne",
+      "cards": [
+        "fr.appendix.ne-drop",
+        "fr.sound.an",
+        "fr.sound.u"
+      ],
+      "annotations": [
+        {
+          "span": "J'ai rien",
+          "pronunciation": "ʒe ʁjɛ̃",
+          "why": {
+            "en": "ne dropped",
+            "ru": "ne выпало"
+          },
+          "card": "fr.appendix.ne-drop"
+        },
+        {
+          "span": "branlé",
+          "pronunciation": "bʁɑ̃le",
+          "why": {
+            "en": "an = [ɑ̃]",
+            "ru": "an = [ɑ̃]"
+          },
+          "card": "fr.sound.an"
+        },
+        {
+          "span": "journée",
+          "pronunciation": "ʒuʁne",
+          "why": {
+            "en": "j = [ʒ], ou = [u]",
+            "ru": "j = [ʒ], ou = [u]"
+          },
+          "card": "fr.sound.u"
+        }
+      ],
+      "translation": {
+        "en": "I've done bugger all all day.",
+        "ru": "Я за весь день ни хрена не сделал."
+      },
+      "meanings": [
+        {
+          "term": "ne rien branler",
+          "meaning": {
+            "en": "(very rude) to do nothing",
+            "ru": "(очень грубо) ничего не делать"
+          }
+        }
+      ],
+      "voice": "Jeanne"
+    },
+    {
+      "id": "fr.phrase.vulgar-gonfle",
+      "text": "Tu me gonfles, sérieux.",
+      "source": {
+        "work": {
+          "en": "Strong language",
+          "ru": "Крепкие выражения"
+        },
+        "character_or_artist": {
+          "en": "vulgar, listen before you use it",
+          "ru": "грубо: сначала послушайте, потом употребляйте"
+        },
+        "year": null,
+        "type": "vulgar"
+      },
+      "difficulty": "medium",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "tym ɡɔ̃fl seʁjø",
+      "cards": [
+        "fr.sentence.e-caduc",
+        "fr.rule.silent-final-letters",
+        "fr.sound.j"
+      ],
+      "annotations": [
+        {
+          "span": "Tu me",
+          "pronunciation": "tym",
+          "why": {
+            "en": "the e of me drops",
+            "ru": "e в me выпадает"
+          },
+          "card": "fr.sentence.e-caduc"
+        },
+        {
+          "span": "gonfles",
+          "pronunciation": "ɡɔ̃fl",
+          "why": {
+            "en": "es silent",
+            "ru": "es не читается"
+          },
+          "card": "fr.rule.silent-final-letters"
+        },
+        {
+          "span": "sérieux",
+          "pronunciation": "seʁjø",
+          "why": {
+            "en": "i before a vowel = [j]",
+            "ru": "i перед гласной = [j]"
+          },
+          "card": "fr.sound.j"
+        }
+      ],
+      "translation": {
+        "en": "You're really getting on my nerves.",
+        "ru": "Ты меня достал, серьёзно."
+      },
+      "meanings": [
+        {
+          "term": "tu me gonfles",
+          "meaning": {
+            "en": "(fairly rude) you're getting on my nerves",
+            "ru": "(грубовато) ты меня достал"
+          }
+        }
+      ],
+      "voice": "Manon"
+    },
+    {
+      "id": "fr.phrase.vulgar-bouffe",
+      "text": "Elle est dégueulasse, cette bouffe.",
+      "source": {
+        "work": {
+          "en": "Strong language",
+          "ru": "Крепкие выражения"
+        },
+        "character_or_artist": {
+          "en": "vulgar, listen before you use it",
+          "ru": "грубо: сначала послушайте, потом употребляйте"
+        },
+        "year": null,
+        "type": "vulgar"
+      },
+      "difficulty": "hard",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "ɛl ɛ deɡœlas sɛt buf",
+      "cards": [
+        "fr.rule.eu-oeu",
+        "fr.rule.double-consonants",
+        "fr.sound.u"
+      ],
+      "annotations": [
+        {
+          "span": "dégueulasse",
+          "pronunciation": "deɡœlas",
+          "why": {
+            "en": "gu = [ɡ], eu = [œ]",
+            "ru": "gu = [ɡ], eu = [œ]"
+          },
+          "card": "fr.rule.eu-oeu"
+        },
+        {
+          "span": "cette",
+          "pronunciation": "sɛt",
+          "why": {
+            "en": "e before tt = [ɛ]",
+            "ru": "e перед tt = [ɛ]"
+          },
+          "card": "fr.rule.double-consonants"
+        },
+        {
+          "span": "bouffe",
+          "pronunciation": "buf",
+          "why": {
+            "en": "ou = [u]",
+            "ru": "ou = [u]"
+          },
+          "card": "fr.sound.u"
+        }
+      ],
+      "translation": {
+        "en": "This food is disgusting.",
+        "ru": "Еда отвратная."
+      },
+      "meanings": [
+        {
+          "term": "dégueulasse",
+          "meaning": {
+            "en": "(rude) disgusting",
+            "ru": "(грубо) мерзкий"
+          }
+        },
+        {
+          "term": "bouffe",
+          "meaning": {
+            "en": "grub",
+            "ru": "жратва"
+          }
+        }
+      ],
+      "voice": "Lucie"
+    },
+    {
+      "id": "fr.phrase.vulgar-tu-fous",
+      "text": "Qu'est-ce que tu fous, bordel ?",
+      "source": {
+        "work": {
+          "en": "Strong language",
+          "ru": "Крепкие выражения"
+        },
+        "character_or_artist": {
+          "en": "vulgar, listen before you use it",
+          "ru": "грубо: сначала послушайте, потом употребляйте"
+        },
+        "year": null,
+        "type": "vulgar"
+      },
+      "difficulty": "hard",
+      "slang_optional": true,
+      "casual": true,
+      "verified": false,
+      "verification": {
+        "note": "Written for this app, not quoted. IPA and wording need hand-checking.",
+        "url": null,
+        "level": "authored-not-checked"
+      },
+      "ipa": "kɛs kə ty fu bɔʁdɛl",
+      "cards": [
+        "fr.sentence.e-caduc-chains",
+        "fr.rule.u-vs-ou",
+        "fr.rule.final-consonants-careful"
+      ],
+      "annotations": [
+        {
+          "span": "Qu'est-ce que",
+          "pronunciation": "kɛs kə",
+          "why": {
+            "en": "said as two syllables",
+            "ru": "произносится в два слога"
+          },
+          "card": "fr.sentence.e-caduc-chains"
+        },
+        {
+          "span": "tu fous",
+          "pronunciation": "ty fu",
+          "why": {
+            "en": "u [y] against ou [u]",
+            "ru": "u [y] против ou [u]"
+          },
+          "card": "fr.rule.u-vs-ou"
+        },
+        {
+          "span": "bordel",
+          "pronunciation": "bɔʁdɛl",
+          "why": {
+            "en": "final l heard",
+            "ru": "конечная l слышна"
+          },
+          "card": "fr.rule.final-consonants-careful"
+        }
+      ],
+      "translation": {
+        "en": "What the hell are you doing?",
+        "ru": "Ты что творишь, чёрт возьми?"
+      },
+      "meanings": [
+        {
+          "term": "qu'est-ce que tu fous",
+          "meaning": {
+            "en": "(rude) what are you doing",
+            "ru": "(грубо) что ты делаешь"
+          }
+        }
+      ],
+      "voice": "Hugo"
+    }
+  ],
+  "card_coverage": {
+    "fr.sentence.full-vowels": [],
+    "fr.sentence.final-stress": [],
+    "fr.rule.accents-letters": [],
+    "fr.rule.silent-final-letters": [
+      "fr.phrase.daily-carte",
+      "fr.phrase.daily-repeter",
+      "fr.phrase.daily-rendez-vous",
+      "fr.phrase.daily-train",
+      "fr.phrase.slang-flemme",
+      "fr.phrase.slang-wesh",
+      "fr.phrase.slang-meuf",
+      "fr.phrase.slang-capte",
+      "fr.phrase.vulgar-chier",
+      "fr.phrase.vulgar-gonfle"
+    ],
+    "fr.rule.final-consonants-careful": [
+      "fr.phrase.slang-ouf",
+      "fr.phrase.slang-chelou",
+      "fr.phrase.vulgar-bordel",
+      "fr.phrase.vulgar-tu-fous"
+    ],
+    "fr.sound.consonants-plain": [],
+    "fr.rule.double-consonants": [
+      "fr.phrase.daily-addition",
+      "fr.phrase.slang-flemme",
+      "fr.phrase.vulgar-bouffe"
+    ],
+    "fr.sound.i": [],
+    "fr.sound.a": [],
+    "fr.sound.u": [
+      "fr.phrase.daily-metro",
+      "fr.phrase.vulgar-foutre",
+      "fr.phrase.vulgar-branler",
+      "fr.phrase.vulgar-bouffe"
+    ],
+    "fr.sound.y": [
+      "fr.phrase.slang-seum",
+      "fr.phrase.slang-thune"
+    ],
+    "fr.rule.u-vs-ou": [
+      "fr.phrase.vulgar-tu-fous"
+    ],
+    "fr.sound.e": [],
+    "fr.sound.eh": [
+      "fr.phrase.slang-thune"
+    ],
+    "fr.sound.schwa": [],
+    "fr.rule.e-letter": [],
+    "fr.rule.e-endings": [
+      "fr.phrase.daily-carte",
+      "fr.phrase.vulgar-putain",
+      "fr.phrase.vulgar-casse",
+      "fr.phrase.vulgar-connerie"
+    ],
+    "fr.rule.ai-ei": [
+      "fr.phrase.daily-cafe",
+      "fr.phrase.vulgar-merde"
+    ],
+    "fr.sound.o-closed": [],
+    "fr.sound.o-open": [],
+    "fr.rule.o-au-eau": [
+      "fr.phrase.slang-grave"
+    ],
+    "fr.sound.eu-closed": [],
+    "fr.sound.eu-open": [],
+    "fr.rule.eu-oeu": [
+      "fr.phrase.daily-carte",
+      "fr.phrase.daily-regarde",
+      "fr.phrase.slang-seum",
+      "fr.phrase.vulgar-gueule",
+      "fr.phrase.vulgar-bouffe"
+    ],
+    "fr.sound.r": [
+      "fr.phrase.daily-regarde",
+      "fr.phrase.slang-relou",
+      "fr.phrase.slang-wesh",
+      "fr.phrase.vulgar-merde"
+    ],
+    "fr.sound.l": [
+      "fr.phrase.vulgar-gueule"
+    ],
+    "fr.sound.an": [
+      "fr.phrase.daily-repeter",
+      "fr.phrase.slang-chanme",
+      "fr.phrase.vulgar-chiant",
+      "fr.phrase.vulgar-branler"
+    ],
+    "fr.sound.on": [
+      "fr.phrase.daily-cafe",
+      "fr.phrase.vulgar-chiant"
+    ],
+    "fr.sound.in": [
+      "fr.phrase.daily-combien",
+      "fr.phrase.daily-train",
+      "fr.phrase.slang-inquiete",
+      "fr.phrase.vulgar-putain",
+      "fr.phrase.vulgar-foutre"
+    ],
+    "fr.rule.nasal-spellings": [],
+    "fr.rule.nasal-or-not": [
+      "fr.phrase.daily-journee",
+      "fr.phrase.vulgar-connerie"
+    ],
+    "fr.rule.ent-endings": [],
+    "fr.sound.j": [
+      "fr.phrase.daily-regale",
+      "fr.phrase.slang-chuis",
+      "fr.phrase.vulgar-putain",
+      "fr.phrase.vulgar-chier",
+      "fr.phrase.vulgar-gonfle"
+    ],
+    "fr.rule.ill-il": [
+      "fr.phrase.daily-ca-va",
+      "fr.phrase.slang-bail"
+    ],
+    "fr.rule.i-y-before-vowel": [],
+    "fr.sound.w": [
+      "fr.phrase.daily-ca-va",
+      "fr.phrase.slang-wesh"
+    ],
+    "fr.rule.oi-oin": [
+      "fr.phrase.daily-metro",
+      "fr.phrase.slang-chanme",
+      "fr.phrase.slang-bail",
+      "fr.phrase.vulgar-bordel",
+      "fr.phrase.vulgar-casse"
+    ],
+    "fr.sound.hu": [],
+    "fr.sound.sh-zh": [
+      "fr.phrase.daily-souci",
+      "fr.phrase.slang-chelou",
+      "fr.phrase.slang-inquiete",
+      "fr.phrase.vulgar-chiant"
+    ],
+    "fr.rule.c-g-soft-hard": [
+      "fr.phrase.daily-combien",
+      "fr.phrase.daily-souci",
+      "fr.phrase.daily-regale",
+      "fr.phrase.vulgar-casse"
+    ],
+    "fr.rule.s-z": [
+      "fr.phrase.daily-repeter"
+    ],
+    "fr.sound.gn": [],
+    "fr.rule.digraphs": [],
+    "fr.rule.ti-tion": [
+      "fr.phrase.daily-addition"
+    ],
+    "fr.rule.x": [
+      "fr.phrase.daily-metro"
+    ],
+    "fr.rule.h-muet-aspire": [
+      "fr.phrase.daily-journee"
+    ],
+    "fr.sentence.enchainement": [
+      "fr.phrase.daily-train",
+      "fr.phrase.slang-meuf"
+    ],
+    "fr.rule.elision": [
+      "fr.phrase.daily-cafe",
+      "fr.phrase.daily-rendez-vous",
+      "fr.phrase.daily-regale",
+      "fr.phrase.slang-flemme"
+    ],
+    "fr.sentence.liaison-sounds": [],
+    "fr.sentence.liaison-mandatory": [
+      "fr.phrase.daily-journee",
+      "fr.phrase.slang-seum",
+      "fr.phrase.slang-capte",
+      "fr.phrase.vulgar-foutre"
+    ],
+    "fr.sentence.liaison-forbidden": [
+      "fr.phrase.daily-ca-va",
+      "fr.phrase.slang-ouf"
+    ],
+    "fr.sentence.liaison-optional": [],
+    "fr.rule.numbers": [
+      "fr.phrase.daily-rendez-vous"
+    ],
+    "fr.sentence.e-caduc": [
+      "fr.phrase.daily-souci",
+      "fr.phrase.slang-chuis",
+      "fr.phrase.slang-capte",
+      "fr.phrase.vulgar-chier",
+      "fr.phrase.vulgar-gonfle"
+    ],
+    "fr.sentence.e-caduc-chains": [
+      "fr.phrase.daily-regarde",
+      "fr.phrase.vulgar-tu-fous"
+    ],
+    "fr.sentence.rhythm-groups": [],
+    "fr.sentence.intonation-statements": [],
+    "fr.sentence.intonation-questions": [
+      "fr.phrase.daily-combien",
+      "fr.phrase.slang-bail"
+    ],
+    "fr.appendix.ne-drop": [
+      "fr.phrase.slang-inquiete",
+      "fr.phrase.slang-thune",
+      "fr.phrase.vulgar-merde",
+      "fr.phrase.vulgar-branler"
+    ],
+    "fr.appendix.casual-contractions": [
+      "fr.phrase.slang-relou"
+    ],
+    "fr.appendix.casual-assimilation": [
+      "fr.phrase.slang-grave",
+      "fr.phrase.slang-chuis"
+    ],
+    "fr.appendix.verlan-slang": [
+      "fr.phrase.slang-ouf",
+      "fr.phrase.slang-chelou",
+      "fr.phrase.slang-chanme",
+      "fr.phrase.slang-relou",
+      "fr.phrase.slang-grave",
+      "fr.phrase.slang-meuf"
+    ]
+  }
+}

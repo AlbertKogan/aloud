@@ -1,0 +1,30 @@
+# Secrets
+.env*
+!.env.example
+
+# OS, editors, local tool settings
+.DS_Store
+.idea/
+.vscode/
+.claude/settings.local.json
+
+# Rust, Node, Python
+/target/
+node_modules/
+__pycache__/
+*.pyc
+
+# Content you generate yourself (see AGENTS.md)
+/content/local/
+/app/audio/
+/app/content.json
+/app/word-timings.json
+
+# Downloaded model and files built by `make browser`
+/models/
+/app/scoring/pkg/
+/app/vendor/ort/
+/app/scoring-data.json
+
+# Leftovers of the proof of concept
+/poc/

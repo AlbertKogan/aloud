@@ -1,0 +1,7 @@
+{
+  "_comment": "espeak/curated IPA symbol -> model vocabulary symbol, applied after stress, length and tie marks are stripped. Diffing espeak fr-fr output (data/phrases.json plus about 100 extra words) against model_vocab.txt on 2026-11-25 found NO missing symbol. The entries below cover symbols a person may type in curated IPA that the vocabulary lacks.",
+  "map": {
+    "g": "ɡ",
+    "ɥ": "y"
+  }
+}

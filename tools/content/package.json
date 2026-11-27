@@ -1,0 +1,11 @@
+{
+  "name": "aloud-content",
+  "version": "1.0.0",
+  "description": "Generate Reference audio via ElevenLabs and write the app's content files",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@elevenlabs/elevenlabs-js": "^2.79.0"
+  }
+}
